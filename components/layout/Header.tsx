@@ -500,10 +500,14 @@ export default function Header() {
                   <div className="space-y-5">
                     {/* Website Design & Development */}
                     <div>
-                      <div className="flex items-center gap-2 pb-2 mb-2.5 border-b border-orange-200/60 font-saira font-bold text-xs uppercase tracking-wider text-slate-900">
+                      <Link
+                        href="/services/web-development"
+                        onClick={() => setActiveDropdown(null)}
+                        className="flex items-center gap-2 pb-2 mb-2.5 border-b border-orange-200/60 font-saira font-bold text-xs uppercase tracking-wider text-slate-900 hover:text-primary transition-colors"
+                      >
                         {servicesMegaMenu.col1.webDev.icon}
                         <span>{servicesMegaMenu.col1.webDev.category}</span>
-                      </div>
+                      </Link>
                       <ul className="space-y-1">
                         {servicesMegaMenu.col1.webDev.items.map((sub, i) => (
                           <li key={i}>
@@ -805,9 +809,13 @@ export default function Header() {
                             <div className="space-y-4 pt-1">
                               {/* Web Dev */}
                               <div>
-                                <div className="font-mono text-[10px] text-slate-400 uppercase tracking-widest font-bold mb-1">
+                                <Link
+                                  href="/services/web-development"
+                                  onClick={() => setIsOpen(false)}
+                                  className="block font-mono text-[10px] text-slate-500 hover:text-primary uppercase tracking-widest font-bold mb-1 transition-colors"
+                                >
                                   {servicesMegaMenu.col1.webDev.category}
-                                </div>
+                                </Link>
                                 {servicesMegaMenu.col1.webDev.items.map((sub, sIdx) => (
                                   <Link
                                     key={sIdx}
