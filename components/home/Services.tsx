@@ -54,7 +54,7 @@ export default function Services({ showBottomCta = true }: ServicesProps) {
       num: "05",
       title: "Website Maintenance",
       desc: "Updates, backups, uptime monitoring, and technical fixes handled every month, so your website stays reliable without you having to think about it.",
-      href: "/services/maintenance",
+      href: "/services/website-maintenance",
       icon: <Wrench className="w-6 h-6 text-amber-500" />,
       badgeColor: "from-amber-500/20 via-orange-400/10 to-transparent text-amber-500 border-amber-500/30",
     },

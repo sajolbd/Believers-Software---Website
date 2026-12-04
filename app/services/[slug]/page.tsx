@@ -312,7 +312,5 @@ export default function SingleServicePage({ params }: Props) {
 }
 
 export function generateStaticParams() {
-  return [
-    { slug: "maintenance" },
-  ];
+  return [];
 }

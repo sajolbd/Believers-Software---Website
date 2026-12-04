@@ -140,6 +140,7 @@ export default function Header() {
         items: [
           { name: "WordPress Security", href: "/services/wordpress-security" },
           { name: "WordPress Malware Removal", href: "/services/wordpress-security#malware" },
+          { name: "Website Maintenance", href: "/services/website-maintenance" },
         ],
       },
     },
