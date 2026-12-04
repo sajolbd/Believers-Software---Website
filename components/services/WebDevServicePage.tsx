@@ -33,7 +33,6 @@ import {
   Briefcase,
   DollarSign,
   TrendingUp,
-  Clock,
   Check,
   Sliders,
 } from "lucide-react";
