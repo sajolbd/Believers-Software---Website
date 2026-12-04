@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import Container from "components/shared/Container";
+import { AnimatedStatText } from "components/shared/AnimatedNumber";
 import {
   ArrowRight,
   CheckCircle2,
@@ -545,7 +546,7 @@ export default function WebDevServicePage() {
                 className="rounded-2xl bg-white/[0.04] backdrop-blur-sm border border-white/10 hover:border-primary/45 p-4 transition-colors"
               >
                 <b className="block font-saira font-bold text-2xl sm:text-[26px] text-primary leading-tight mb-1">
-                  {stat.value}
+                  <AnimatedStatText text={stat.value} />
                 </b>
                 <span className="text-xs sm:text-[13px] text-slate-300 leading-snug block">
                   {stat.label}
@@ -1163,7 +1164,7 @@ export default function WebDevServicePage() {
                   {project.title}
                 </h3>
                 <p className="text-sm sm:text-[15px] text-slate-600 leading-relaxed">
-                  {project.desc}
+                  <AnimatedStatText text={project.desc} />
                 </p>
               </div>
             ))}

@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Sparkles, Code, Search, ShieldCheck, Layout, Zap, CheckCircle2, Cpu } from "lucide-react";
 import Container from "components/shared/Container";
+import { AnimatedStatText } from "components/shared/AnimatedNumber";
 
 export default function Hero() {
   const badges = [
@@ -252,7 +253,7 @@ export default function Hero() {
                     <h4 className="font-bold text-[11px] sm:text-xs text-slate-800 leading-tight">SEO &amp; Growth</h4>
                   </div>
                   <span className="font-mono text-[9px] sm:text-[10px] text-[#3FC7B0] font-bold flex items-center gap-1 mt-0.5">
-                    <CheckCircle2 className="w-3 h-3" /> +140% Rank
+                    <CheckCircle2 className="w-3 h-3" /> <AnimatedStatText text="+140% Rank" />
                   </span>
                 </div>
               </motion.div>
@@ -272,7 +273,7 @@ export default function Hero() {
                     <h4 className="font-bold text-[11px] sm:text-xs text-slate-800 leading-tight">Security &amp; Care</h4>
                   </div>
                   <span className="font-mono text-[9px] sm:text-[10px] text-emerald-600 font-bold block mt-0.5">
-                    0 Malware · 99.9%
+                    <AnimatedStatText text="0 Malware · 99.9%" />
                   </span>
                 </div>
               </motion.div>

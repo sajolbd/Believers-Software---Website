@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import GlowButton from "./GlowButton";
 import Container from "components/shared/Container";
+import { AnimatedStatText } from "components/shared/AnimatedNumber";
 import { motion, AnimatePresence } from "framer-motion";
 import {
   Menu,
@@ -137,8 +138,8 @@ export default function Header() {
         category: "WordPress Security",
         icon: <Lock className="w-4 h-4 text-rose-500" />,
         items: [
-          { name: "WordPress Security", href: "/services/security" },
-          { name: "WordPress Malware Removal", href: "/services/security#malware" },
+          { name: "WordPress Security", href: "/services/wordpress-security" },
+          { name: "WordPress Malware Removal", href: "/services/wordpress-security#malware" },
         ],
       },
     },
@@ -487,7 +488,7 @@ export default function Header() {
                       <TrendingUp className="w-4 h-4" />
                     </div>
                     <div>
-                      <div className="font-bold text-xs text-white">+500% Growth</div>
+                      <div className="font-bold text-xs text-white"><AnimatedStatText text="+500% Growth" /></div>
                       <div className="text-[10px] text-slate-400">Guaranteed Technical Audit</div>
                     </div>
                   </div>
@@ -525,10 +526,14 @@ export default function Header() {
 
                     {/* Software Development */}
                     <div>
-                      <div className="flex items-center gap-2 pb-2 mb-2.5 border-b border-orange-200/60 font-saira font-bold text-xs uppercase tracking-wider text-slate-900">
+                      <Link
+                        href="/services/software-development"
+                        onClick={() => setActiveDropdown(null)}
+                        className="flex items-center gap-2 pb-2 mb-2.5 border-b border-orange-200/60 font-saira font-bold text-xs uppercase tracking-wider text-slate-900 hover:text-primary transition-colors"
+                      >
                         {servicesMegaMenu.col1.softwareDev.icon}
                         <span>{servicesMegaMenu.col1.softwareDev.category}</span>
-                      </div>
+                      </Link>
                       <ul className="space-y-1">
                         {servicesMegaMenu.col1.softwareDev.items.map((sub, i) => (
                           <li key={i}>
@@ -598,10 +603,14 @@ export default function Header() {
 
                     {/* WordPress Security */}
                     <div>
-                      <div className="flex items-center gap-2 pb-2 mb-2.5 border-b border-orange-200/60 font-saira font-bold text-xs uppercase tracking-wider text-slate-900">
+                      <Link
+                        href="/services/wordpress-security"
+                        onClick={() => setActiveDropdown(null)}
+                        className="flex items-center gap-2 pb-2 mb-2.5 border-b border-orange-200/60 font-saira font-bold text-xs uppercase tracking-wider text-slate-900 hover:text-primary transition-colors"
+                      >
                         {servicesMegaMenu.col2.security.icon}
                         <span>{servicesMegaMenu.col2.security.category}</span>
-                      </div>
+                      </Link>
                       <ul className="space-y-1">
                         {servicesMegaMenu.col2.security.items.map((sub, i) => (
                           <li key={i}>
@@ -620,10 +629,14 @@ export default function Header() {
 
                   {/* Col 3: Digital Marketing */}
                   <div>
-                    <div className="flex items-center gap-2 pb-2 mb-2.5 border-b border-orange-200/60 font-saira font-bold text-xs uppercase tracking-wider text-slate-900">
+                    <Link
+                      href="/services/digital-marketing"
+                      onClick={() => setActiveDropdown(null)}
+                      className="flex items-center gap-2 pb-2 mb-2.5 border-b border-orange-200/60 font-saira font-bold text-xs uppercase tracking-wider text-slate-900 hover:text-primary transition-colors"
+                    >
                       {servicesMegaMenu.col3.marketing.icon}
                       <span>{servicesMegaMenu.col3.marketing.category}</span>
-                    </div>
+                    </Link>
 
                     <div className="space-y-3">
                       {/* Advertising */}
@@ -672,10 +685,14 @@ export default function Header() {
                   <div className="space-y-4">
                     {/* Core SEO */}
                     <div>
-                      <div className="flex items-center gap-2 pb-2 mb-2 border-b border-orange-200/60 font-saira font-bold text-xs uppercase tracking-wider text-slate-900">
+                      <Link
+                        href="/services/seo"
+                        onClick={() => setActiveDropdown(null)}
+                        className="flex items-center gap-2 pb-2 mb-2 border-b border-orange-200/60 font-saira font-bold text-xs uppercase tracking-wider text-slate-900 hover:text-primary transition-colors"
+                      >
                         {servicesMegaMenu.col4.seo.icon}
                         <span>{servicesMegaMenu.col4.seo.category}</span>
-                      </div>
+                      </Link>
                       <span className="font-mono text-[10px] font-bold text-slate-400 uppercase tracking-widest block mb-1">
                         {servicesMegaMenu.col4.seo.title}
                       </span>
@@ -830,9 +847,13 @@ export default function Header() {
 
                               {/* Software Dev */}
                               <div>
-                                <div className="font-mono text-[10px] text-slate-400 uppercase tracking-widest font-bold mb-1">
+                                <Link
+                                  href="/services/software-development"
+                                  onClick={() => setIsOpen(false)}
+                                  className="block font-mono text-[10px] text-slate-500 hover:text-primary uppercase tracking-widest font-bold mb-1 transition-colors"
+                                >
                                   {servicesMegaMenu.col1.softwareDev.category}
-                                </div>
+                                </Link>
                                 {servicesMegaMenu.col1.softwareDev.items.map((sub, sIdx) => (
                                   <Link
                                     key={sIdx}
@@ -874,9 +895,13 @@ export default function Header() {
 
                               {/* Security */}
                               <div>
-                                <div className="font-mono text-[10px] text-slate-400 uppercase tracking-widest font-bold mb-1">
+                                <Link
+                                  href="/services/wordpress-security"
+                                  onClick={() => setIsOpen(false)}
+                                  className="block font-mono text-[10px] text-slate-500 hover:text-primary uppercase tracking-widest font-bold mb-1 transition-colors"
+                                >
                                   {servicesMegaMenu.col2.security.category}
-                                </div>
+                                </Link>
                                 {servicesMegaMenu.col2.security.items.map((sub, sIdx) => (
                                   <Link
                                     key={sIdx}
@@ -891,9 +916,13 @@ export default function Header() {
 
                               {/* Marketing */}
                               <div>
-                                <div className="font-mono text-[10px] text-slate-400 uppercase tracking-widest font-bold mb-1">
+                                <Link
+                                  href="/services/digital-marketing"
+                                  onClick={() => setIsOpen(false)}
+                                  className="block font-mono text-[10px] text-slate-500 hover:text-primary uppercase tracking-widest font-bold mb-1 transition-colors"
+                                >
                                   {servicesMegaMenu.col3.marketing.category}
-                                </div>
+                                </Link>
                                 {servicesMegaMenu.col3.marketing.advertising.items.map((sub, sIdx) => (
                                   <Link
                                     key={sIdx}
@@ -918,9 +947,13 @@ export default function Header() {
 
                               {/* SEO & AI Search */}
                               <div>
-                                <div className="font-mono text-[10px] text-slate-400 uppercase tracking-widest font-bold mb-1">
-                                  SEO & AI Search Optimization
-                                </div>
+                                <Link
+                                  href="/services/seo"
+                                  onClick={() => setIsOpen(false)}
+                                  className="block font-mono text-[10px] text-slate-500 hover:text-primary uppercase tracking-widest font-bold mb-1 transition-colors"
+                                >
+                                  SEO &amp; AI Search Optimization
+                                </Link>
                                 {servicesMegaMenu.col4.seo.items.map((sub, sIdx) => (
                                   <Link
                                     key={sIdx}

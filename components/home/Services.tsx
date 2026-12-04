@@ -6,6 +6,7 @@ import {
   Megaphone,
   ShieldAlert,
   Wrench,
+  Terminal,
   Sparkles,
   ArrowRight,
   ChevronRight,
@@ -45,7 +46,7 @@ export default function Services({ showBottomCta = true }: ServicesProps) {
       num: "04",
       title: "WordPress Security & Malware Removal",
       desc: "Malware cleanup, hack recovery, and ongoing WordPress security monitoring, so a compromised site never costs you customers.",
-      href: "/services/security",
+      href: "/services/wordpress-security",
       icon: <ShieldAlert className="w-6 h-6 text-rose-500" />,
       badgeColor: "from-rose-500/20 via-red-500/10 to-transparent text-rose-500 border-rose-500/30",
     },
@@ -56,6 +57,14 @@ export default function Services({ showBottomCta = true }: ServicesProps) {
       href: "/services/maintenance",
       icon: <Wrench className="w-6 h-6 text-amber-500" />,
       badgeColor: "from-amber-500/20 via-orange-400/10 to-transparent text-amber-500 border-amber-500/30",
+    },
+    {
+      num: "06",
+      title: "Software Development",
+      desc: "Custom web applications, SaaS products, CRMs, portals, and API integrations designed and built around how your business actually works — with 100% source code ownership.",
+      href: "/services/software-development",
+      icon: <Terminal className="w-6 h-6 text-blue-600" />,
+      badgeColor: "from-blue-500/20 via-indigo-500/10 to-transparent text-blue-600 border-blue-500/30",
     },
   ];
 
@@ -74,7 +83,7 @@ export default function Services({ showBottomCta = true }: ServicesProps) {
             </span>
           </div>
           <h2 className="text-2xl xs:text-3xl sm:text-4xl lg:text-[44px] xl:text-[48px] font-saira font-bold text-slate-900 leading-[1.18] tracking-tight mb-6">
-            Five services. <span className="text-primary">One accountable team.</span>
+            Six services. <span className="text-primary">One accountable team.</span>
           </h2>
           <p className="text-slate-600 leading-relaxed text-base sm:text-lg">
             Most agencies hand your website design and development off to one team,

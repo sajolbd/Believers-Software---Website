@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Container from "components/shared/Container";
+import { AnimatedStatText } from "components/shared/AnimatedNumber";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowUpRight, Sparkles, TrendingUp, Layers } from "lucide-react";
 
@@ -212,7 +213,7 @@ export default function Portfolio() {
                     </span>
                     <strong className="text-slate-900 text-[11px] sm:text-xs font-bold font-saira flex items-center gap-1">
                       <TrendingUp className="w-3 h-3 text-emerald-500 shrink-0" />
-                      {project.statValue1}
+                      <AnimatedStatText text={project.statValue1} />
                     </strong>
                   </div>
 
@@ -221,7 +222,7 @@ export default function Portfolio() {
                       {project.statLabel2}
                     </span>
                     <strong className="text-primary text-[11px] sm:text-xs font-bold font-saira">
-                      {project.statValue2}
+                      <AnimatedStatText text={project.statValue2} />
                     </strong>
                   </div>
                 </div>
