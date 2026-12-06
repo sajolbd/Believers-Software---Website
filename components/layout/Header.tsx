@@ -92,9 +92,9 @@ export default function Header() {
           { name: "Business Website Design", href: "/services/business-website-design" },
           { name: "WordPress Website Development", href: "/services/wordpress-website-development" },
           { name: "E-commerce Website Development", href: "/services/e-commerce-website-development" },
-          { name: "Custom Web Development", href: "/services/web-development#custom" },
-          { name: "Website Redesign", href: "/services/web-development#redesign" },
-          { name: "Landing Page Design", href: "/services/web-development#landing" },
+          { name: "Custom Web Development", href: "/services/custom-web-development" },
+          { name: "Website Redesign", href: "/services/website-redesign" },
+          { name: "Landing Page Design", href: "/services/landing-page-design" },
         ],
       },
       softwareDev: {
