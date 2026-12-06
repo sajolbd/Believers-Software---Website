@@ -90,7 +90,7 @@ export default function Header() {
         items: [
           { name: "Custom Website Design", href: "/services/custom-website-design" },
           { name: "Business Website Design", href: "/services/business-website-design" },
-          { name: "WordPress Website Development", href: "/services/web-development#wordpress" },
+          { name: "WordPress Website Development", href: "/services/wordpress-website-development" },
           { name: "E-commerce Website Development", href: "/services/web-development#ecommerce" },
           { name: "Custom Web Development", href: "/services/web-development#custom" },
           { name: "Website Redesign", href: "/services/web-development#redesign" },
