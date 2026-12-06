@@ -36,6 +36,7 @@ export default function ContactClient() {
   const services = [
     { label: "Custom Website Dev", value: "Custom Website Development" },
     { label: "WordPress Dev", value: "WordPress Development" },
+    { label: "Software Development", value: "Software Development" },
     { label: "Website Maintenance", value: "Website Maintenance" },
     { label: "SEO Services", value: "SEO Services" },
     { label: "Digital Marketing", value: "Digital Marketing" },

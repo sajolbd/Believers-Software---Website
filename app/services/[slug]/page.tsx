@@ -221,11 +221,6 @@ export default function SingleServicePage({ params }: Props) {
 
         {/* Header Block */}
         <div className="max-w-3xl mb-12">
-          <div className="inline-flex items-center gap-3 px-4 py-1.5 rounded-full bg-slate-900 text-white shadow-md mb-6 border border-slate-800">
-            <span className="font-mono text-xs font-bold text-primary tracking-widest uppercase">
-              {service.num}
-            </span>
-          </div>
           <h1 className="text-2xl xs:text-3xl sm:text-4xl lg:text-[46px] xl:text-[50px] font-saira font-bold text-slate-900 leading-[1.15] tracking-tight mb-6">
             {service.title}
           </h1>

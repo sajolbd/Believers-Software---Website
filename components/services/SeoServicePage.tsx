@@ -49,7 +49,6 @@ const heroChips = ["Technical SEO", "Local SEO", "Content SEO", "Link building"]
 
 const heroStats = [
   { value: "+140%", label: "Organic traffic in 6 months" },
-  { value: "95+", label: "Core Web Vitals" },
   { value: "1 day", label: "Quote response" },
   { value: "5.0★", label: "Client rating" },
   { value: "100%", label: "Ownership of your accounts" },
@@ -498,11 +497,6 @@ export default function SeoServicePage() {
         <Container className="relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-7">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/15 border border-primary/35 text-primary font-mono text-xs font-bold uppercase tracking-widest mb-5">
-                <Sparkles className="w-3.5 h-3.5 animate-pulse" />
-                <span>Service · SEO Services</span>
-              </div>
-
               <h1 className="text-2xl xs:text-3xl sm:text-4xl lg:text-[44px] xl:text-[50px] font-saira font-bold text-white leading-[1.14] tracking-tight mb-5">
                 SEO Services From an SEO Company That Shows You the Numbers
               </h1>
@@ -564,12 +558,12 @@ export default function SeoServicePage() {
             </div>
           </div>
 
-          {/* 6 Stats Row */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3.5 sm:gap-4 mt-10 sm:mt-12">
+          {/* 5 Stats Row */}
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-4 mt-10 sm:mt-12">
             {heroStats.map((stat) => (
               <div
                 key={stat.label}
-                className="rounded-2xl bg-white/[0.04] backdrop-blur-sm border border-white/10 hover:border-primary/45 p-4 transition-colors"
+                className="last:col-span-2 sm:last:col-span-1 rounded-2xl bg-white/[0.04] backdrop-blur-sm border border-white/10 hover:border-primary/45 p-4 transition-colors"
               >
                 <b className="block font-saira font-bold text-2xl sm:text-[26px] text-primary leading-tight mb-1">
                   <AnimatedStatText text={stat.value} />

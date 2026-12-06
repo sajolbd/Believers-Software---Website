@@ -9,6 +9,7 @@ export default function Hero() {
   const badges = [
     "Custom Website Development",
     "WordPress Development",
+    "Software Development",
     "Website Maintenance",
     "SEO Services",
     "Digital & Social Media Marketing",

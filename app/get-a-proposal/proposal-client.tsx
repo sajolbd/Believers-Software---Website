@@ -21,6 +21,7 @@ import {
   Megaphone,
   Monitor,
   Layout,
+  Terminal,
   DollarSign,
   Users,
   X,
@@ -57,6 +58,7 @@ export default function ProposalClient() {
   const servicesList = [
     { label: "Custom Website", icon: Layout },
     { label: "WordPress Dev", icon: Monitor },
+    { label: "Software Development", icon: Terminal },
     { label: "Maintenance", icon: Wrench },
     { label: "SEO", icon: Search },
     { label: "Digital Marketing", icon: Megaphone },

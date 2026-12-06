@@ -599,11 +599,6 @@ export default function WebsiteMaintenanceServicePage() {
         <Container className="relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-7">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/15 border border-primary/35 text-primary font-mono text-xs font-bold uppercase tracking-widest mb-5">
-                <Sparkles className="w-3.5 h-3.5 animate-pulse" />
-                <span>Service · Website Maintenance</span>
-              </div>
-
               <h1 className="text-2xl xs:text-3xl sm:text-4xl lg:text-[44px] xl:text-[50px] font-saira font-bold text-white leading-[1.14] tracking-tight mb-5">
                 Website Maintenance Services That Keep Your Site Fast, Secure and Online
               </h1>
