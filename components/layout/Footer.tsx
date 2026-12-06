@@ -68,9 +68,9 @@ export default function Footer() {
             </h5>
             <ul className="grid grid-cols-2 gap-x-4 gap-y-2.5 text-sm">
               <li>
-                <a href="#portfolio" className="hover:text-primary transition-colors duration-150">
+                <Link href="/portfolio" className="hover:text-primary transition-colors duration-150">
                   Our Work
-                </a>
+                </Link>
               </li>
               <li>
                 <a href="#testimonials" className="hover:text-primary transition-colors duration-150">

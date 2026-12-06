@@ -3,6 +3,7 @@
 import type { MetadataRoute } from "next";
 
 import { BLOG_POSTS } from "lib/blogData";
+import { PORTFOLIO_PROJECTS } from "lib/portfolioData";
 import { SITE_URL } from "lib/seo";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -17,6 +18,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${SITE_URL}/services`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${SITE_URL}/portfolio`,
       lastModified,
       changeFrequency: "weekly",
       priority: 0.9,
@@ -71,5 +78,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...staticRoutes, ...serviceRoutes, ...blogRoutes];
+  const portfolioRoutes: MetadataRoute.Sitemap = PORTFOLIO_PROJECTS.map((project) => ({
+    url: `${SITE_URL}/portfolio/${project.slug}`,
+    lastModified,
+    changeFrequency: "monthly",
+    priority: project.featured ? 0.85 : 0.7,
+  }));
+
+  return [...staticRoutes, ...serviceRoutes, ...portfolioRoutes, ...blogRoutes];
 }
