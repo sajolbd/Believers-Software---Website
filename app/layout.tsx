@@ -23,6 +23,10 @@ export const metadata: Metadata = {
   alternates: {
     canonical: SITE_URL,
   },
+  robots: {
+    index: true,
+    follow: true,
+  },
   title: "Believers Software — Custom Web Apps, WordPress, SEO & Security",
   description:
     "Believers Software is a full-service web & digital growth agency offering custom JavaScript & WordPress development, SEO, digital marketing, and security under one roof.",
