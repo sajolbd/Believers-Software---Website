@@ -6,6 +6,7 @@ import "./globals.css";
 import { Saira } from "next/font/google";
 import ClientLayout from "./client-layout";
 import RootLayoutComponent from "components/layout/RootLayout";
+import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "lib/seo";
 
 
 const saira = Saira({
@@ -15,14 +16,13 @@ const saira = Saira({
   variable: "--font-saira",
 });
 
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ||
-  (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "https://www.believerssoftware.com");
-
 /* ---------------- METADATA ---------------- */
 
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(SITE_URL),
+  alternates: {
+    canonical: SITE_URL,
+  },
   title: "Believers Software — Custom Web Apps, WordPress, SEO & Security",
   description:
     "Believers Software is a full-service web & digital growth agency offering custom JavaScript & WordPress development, SEO, digital marketing, and security under one roof.",
@@ -51,22 +51,9 @@ export const metadata: Metadata = {
     title: "Believers Software — Full-Service Web & Digital Growth Agency",
     description:
       "A website that actually earns its keep — custom JavaScript apps, WordPress development, SEO, marketing, and security handled by one accountable team.",
-    url: siteUrl,
-    siteName: "Believers Software",
-    images: [
-      {
-        url: `${siteUrl}/og-image.png`,
-        width: 1200,
-        height: 630,
-        alt: "Believers Software — Full-Service Web & Digital Growth Agency",
-      },
-      {
-        url: `${siteUrl}/og-image-1200x630.png`,
-        width: 1200,
-        height: 630,
-        alt: "Believers Software — Full-Service Web & Digital Growth Agency",
-      },
-    ],
+    url: SITE_URL,
+    siteName: SITE_NAME,
+    images: [DEFAULT_OG_IMAGE],
     locale: "en_US",
     type: "website",
   },
@@ -75,7 +62,7 @@ export const metadata: Metadata = {
     title: "Believers Software — Full-Service Web & Digital Growth Agency",
     description:
       "A website that actually earns its keep — custom JavaScript apps, WordPress development, SEO, marketing, and security.",
-    images: [`${siteUrl}/og-image.png`],
+    images: [DEFAULT_OG_IMAGE.url],
   },
 };
 
@@ -92,15 +79,6 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={saira.variable}>
-      <head>
-        <meta property="og:image" content={`${siteUrl}/og-image.png`} />
-        <meta property="og:image:secure_url" content={`${siteUrl}/og-image.png`} />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta property="og:image:type" content="image/png" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:image" content={`${siteUrl}/og-image.png`} />
-      </head>
       <body className={`${saira.className} font-sans antialiased`}>
         {/* NoScript Fallback */}
         <noscript>

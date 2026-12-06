@@ -88,7 +88,7 @@ export default function Header() {
         category: "Website Design & Development",
         icon: <Code className="w-4 h-4 text-primary" />,
         items: [
-          { name: "Custom Website Design", href: "/services/web-development" },
+          { name: "Custom Website Design", href: "/services/custom-website-design" },
           { name: "Business Website Design", href: "/services/web-development#business" },
           { name: "WordPress Website Development", href: "/services/web-development#wordpress" },
           { name: "E-commerce Website Development", href: "/services/web-development#ecommerce" },
