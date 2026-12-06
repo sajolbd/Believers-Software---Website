@@ -36,6 +36,7 @@ export default function PortfolioGridClient() {
             <button
               key={cat}
               type="button"
+              aria-pressed={isActive}
               onClick={() => setActiveCategory(cat)}
               className={`px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full text-xs font-mono font-bold transition-all duration-300 flex items-center gap-2 cursor-pointer ${
                 isActive
@@ -59,7 +60,10 @@ export default function PortfolioGridClient() {
       </div>
 
       {/* Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
+      <div
+        data-portfolio-grid
+        className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7"
+      >
         {filtered.map((project) => (
           <ProjectCard key={project.slug} project={project} />
         ))}

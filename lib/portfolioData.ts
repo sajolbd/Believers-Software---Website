@@ -38,7 +38,7 @@ export interface PortfolioProject {
   duration: string;
   industry: string;
   category: string;
-  categorySlug: string;
+  categorySlug: PortfolioCategorySlug;
   featured: boolean;
   liveUrl?: string;
   coverImage: string;
@@ -76,6 +76,11 @@ export const PORTFOLIO_CATEGORIES = [
   "SaaS & Web App",
   "E-Commerce",
 ] as const;
+
+export type PortfolioCategorySlug = Exclude<
+  (typeof PORTFOLIO_CATEGORIES)[number],
+  "All"
+>;
 
 export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
   {

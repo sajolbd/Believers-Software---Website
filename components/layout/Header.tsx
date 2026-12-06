@@ -342,7 +342,7 @@ export default function Header() {
                       animate={{ opacity: 1, y: 0, scale: 1 }}
                       exit={{ opacity: 0, y: 8, scale: 0.98 }}
                       transition={{ duration: 0.2, ease: "easeOut" }}
-                      className="absolute top-full left-1/2 -translate-x-1/2 mt-2 z-50 pointer-events-auto w-[380px]"
+                      className="absolute top-full left-1/2 -translate-x-1/2 mt-2 z-50 pointer-events-auto w-[380px] whitespace-normal"
                     >
                       <div className="rounded-2xl bg-white border border-slate-200/90 shadow-xl p-4 space-y-2">
                         {item.workItems.map((sub, i) => (
@@ -352,14 +352,14 @@ export default function Header() {
                             onClick={() => setActiveDropdown(null)}
                             className="flex items-start gap-3.5 p-3 rounded-xl hover:bg-slate-50 transition-all group/sub"
                           >
-                            <div className="p-2 rounded-lg bg-slate-100 group-hover/sub:bg-primary/10 transition-colors">
+                            <div className="p-2 rounded-lg bg-slate-100 group-hover/sub:bg-primary/10 transition-colors shrink-0">
                               {sub.icon}
                             </div>
-                            <div>
+                            <div className="min-w-0 flex-1">
                               <span className="font-saira font-bold text-slate-900 group-hover/sub:text-primary text-sm block">
                                 {sub.name}
                               </span>
-                              <span className="text-xs text-slate-500 font-normal">{sub.desc}</span>
+                              <span className="text-xs text-slate-500 font-normal leading-relaxed block mt-0.5">{sub.desc}</span>
                             </div>
                           </Link>
                         ))}
@@ -373,7 +373,7 @@ export default function Header() {
                       animate={{ opacity: 1, y: 0, scale: 1 }}
                       exit={{ opacity: 0, y: 0, scale: 1 }}
                       transition={{ duration: 0.2, ease: "easeOut" }}
-                      className="absolute top-full left-1/2 -translate-x-1/2 mt-2 z-50 pointer-events-auto w-[380px]"
+                      className="absolute top-full left-1/2 -translate-x-1/2 mt-2 z-50 pointer-events-auto w-[380px] whitespace-normal"
                     >
                       <div className="rounded-2xl bg-white border border-slate-200/90 shadow-xl p-4 space-y-2">
                         {item.whyUsItems.map((sub, i) => (
@@ -383,14 +383,14 @@ export default function Header() {
                             onClick={() => setActiveDropdown(null)}
                             className="flex items-start gap-3.5 p-3 rounded-xl hover:bg-slate-50 transition-all group/sub"
                           >
-                            <div className="p-2 rounded-lg bg-slate-100 group-hover/sub:bg-primary/10 transition-colors">
+                            <div className="p-2 rounded-lg bg-slate-100 group-hover/sub:bg-primary/10 transition-colors shrink-0">
                               {sub.icon}
                             </div>
-                            <div>
+                            <div className="min-w-0 flex-1">
                               <span className="font-saira font-bold text-slate-900 group-hover/sub:text-primary text-sm block">
                                 {sub.name}
                               </span>
-                              <span className="text-xs text-slate-500 font-normal">{sub.desc}</span>
+                              <span className="text-xs text-slate-500 font-normal leading-relaxed block mt-0.5">{sub.desc}</span>
                             </div>
                           </Link>
                         ))}

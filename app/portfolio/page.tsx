@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Container from "components/shared/Container";
 import PortfolioGridClient from "components/portfolio/PortfolioGridClient";
-import { SITE_NAME, SITE_URL } from "lib/seo";
+import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "lib/seo";
 import { ArrowRight, CheckCircle2, Layers, Sparkles } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -19,6 +19,14 @@ export const metadata: Metadata = {
     url: `${SITE_URL}/portfolio`,
     siteName: SITE_NAME,
     type: "website",
+    images: [DEFAULT_OG_IMAGE],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `Portfolio & Case Studies | ${SITE_NAME}`,
+    description:
+      "Real client websites, SaaS web apps, and e-commerce builds with interactive walkthrough videos and in-depth engineering case studies.",
+    images: [DEFAULT_OG_IMAGE.url],
   },
 };
 

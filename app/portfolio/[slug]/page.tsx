@@ -121,7 +121,9 @@ export default function PortfolioCaseStudyPage({ params }: PageProps) {
     <div className="min-h-screen bg-[#FCFDFD] pb-24">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
       />
 
       {/* Breadcrumbs Bar */}

@@ -34,7 +34,9 @@ export default function SiteAnimations({ rootRef }: SiteAnimationsProps) {
         )
         .filter(
           (card) =>
-            !card.closest(".marquee-track") && !card.closest(".hero-slider")
+            !card.closest(".marquee-track") &&
+            !card.closest(".hero-slider") &&
+            !card.closest("[data-portfolio-grid]")
         );
 
       cards.forEach((card, index) => {

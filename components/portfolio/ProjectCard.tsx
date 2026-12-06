@@ -14,17 +14,16 @@ interface ProjectCardProps {
 export default function ProjectCard({ project }: ProjectCardProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [isHovered, setIsHovered] = useState(false);
+  const [videoMounted, setVideoMounted] = useState(false);
 
   const handleMouseEnter = () => {
     setIsHovered(true);
+    if (project.demoVideo && !videoMounted) {
+      setVideoMounted(true);
+    }
     if (videoRef.current) {
       videoRef.current.currentTime = 0;
-      const playPromise = videoRef.current.play();
-      if (playPromise && typeof playPromise.catch === "function") {
-        playPromise.catch(() => {
-          // Ignore autoplay interruption on rapid hover out
-        });
-      }
+      videoRef.current.play().catch(() => {});
     }
   };
 
@@ -44,6 +43,8 @@ export default function ProjectCard({ project }: ProjectCardProps) {
       {/* Project Media Preview */}
       <Link
         href={`/portfolio/${project.slug}`}
+        tabIndex={-1}
+        aria-hidden="true"
         className="block h-52 sm:h-56 relative overflow-hidden bg-slate-950"
       >
         <Image
@@ -58,15 +59,16 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
         />
 
-        {project.demoVideo && (
+        {project.demoVideo && videoMounted && (
           <video
             ref={videoRef}
             src={project.demoVideo}
             poster={project.coverImage}
+            autoPlay={isHovered}
             muted
             loop
             playsInline
-            preload="metadata"
+            preload="none"
             className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-500 ${
               isHovered ? "opacity-100" : "opacity-0"
             }`}
@@ -97,13 +99,16 @@ export default function ProjectCard({ project }: ProjectCardProps) {
       {/* Card Body */}
       <div className="p-5 sm:p-6 flex flex-col justify-between flex-grow">
         <div>
-          <div className="flex items-center justify-between gap-2 text-[11px] font-mono text-slate-400 mb-2">
+          <div className="flex items-center justify-between gap-2 text-[11px] font-mono text-slate-500 mb-2">
             <span>{project.client}</span>
             <span>{project.year}</span>
           </div>
 
           <h3 className="text-lg font-saira font-bold text-slate-900 mb-2.5 group-hover:text-primary transition-colors duration-300 leading-snug">
-            <Link href={`/portfolio/${project.slug}`} className="focus:outline-none">
+            <Link
+              href={`/portfolio/${project.slug}`}
+              className="rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            >
               {project.title}
             </Link>
           </h3>
@@ -117,7 +122,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           {/* Key Metrics */}
           <div className="pt-4 border-t border-slate-100 grid grid-cols-2 gap-2.5">
             <div className="bg-slate-50/80 p-2.5 rounded-xl border border-slate-100 group-hover:border-primary/15 transition-colors">
-              <span className="block font-mono text-[9px] text-slate-400 uppercase tracking-wider mb-0.5">
+              <span className="block font-mono text-[9px] text-slate-500 uppercase tracking-wider mb-0.5">
                 {project.statLabel1}
               </span>
               <strong className="text-slate-900 text-[11px] sm:text-xs font-bold font-saira flex items-center gap-1">
@@ -127,7 +132,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             </div>
 
             <div className="bg-slate-50/80 p-2.5 rounded-xl border border-slate-100 group-hover:border-primary/15 transition-colors">
-              <span className="block font-mono text-[9px] text-slate-400 uppercase tracking-wider mb-0.5">
+              <span className="block font-mono text-[9px] text-slate-500 uppercase tracking-wider mb-0.5">
                 {project.statLabel2}
               </span>
               <strong className="text-primary text-[11px] sm:text-xs font-bold font-saira">
@@ -140,6 +145,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           <div className="flex items-center justify-between gap-2 pt-1">
             <Link
               href={`/portfolio/${project.slug}`}
+              tabIndex={-1}
               className="inline-flex items-center gap-1.5 text-xs font-saira font-bold text-slate-900 hover:text-primary transition-colors"
             >
               <span>View Case Study</span>
@@ -151,7 +157,8 @@ export default function ProjectCard({ project }: ProjectCardProps) {
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-[11px] font-mono font-bold text-slate-500 hover:text-primary transition-colors"
+                aria-label={`Visit ${project.shortTitle} live website (opens in new tab)`}
+                className="inline-flex items-center gap-1 text-[11px] font-mono font-bold text-slate-600 hover:text-primary rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors"
               >
                 <span>Live</span>
                 <ExternalLink className="w-3 h-3" />

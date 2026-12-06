@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import {
@@ -38,14 +39,33 @@ export function HeroMediaStage({
   const [viewMode, setViewMode] = useState<"video" | "desktop" | "mobile">(
     demoVideo ? "video" : "desktop"
   );
-  const [isPlaying, setIsPlaying] = useState(true);
+  const [isPlaying, setIsPlaying] = useState(false);
+
+  useEffect(() => {
+    if (viewMode !== "video" || !demoVideo) return;
+    const prefersReduced =
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (prefersReduced) {
+      setIsPlaying(false);
+      return;
+    }
+    const vid = videoRef.current;
+    if (!vid) return;
+    vid
+      .play()
+      .then(() => setIsPlaying(true))
+      .catch(() => setIsPlaying(false));
+  }, [viewMode, demoVideo]);
 
   const togglePlay = () => {
     const vid = videoRef.current;
     if (!vid) return;
     if (vid.paused) {
-      vid.play().catch(() => {});
-      setIsPlaying(true);
+      vid
+        .play()
+        .then(() => setIsPlaying(true))
+        .catch(() => setIsPlaying(false));
     } else {
       vid.pause();
       setIsPlaying(false);
@@ -56,8 +76,10 @@ export function HeroMediaStage({
     const vid = videoRef.current;
     if (!vid) return;
     vid.currentTime = 0;
-    vid.play().catch(() => {});
-    setIsPlaying(true);
+    vid
+      .play()
+      .then(() => setIsPlaying(true))
+      .catch(() => setIsPlaying(false));
   };
 
   const displayHost = liveUrl
@@ -68,14 +90,17 @@ export function HeroMediaStage({
     <div className="space-y-4">
       {/* Mode Switcher Bar */}
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="inline-flex items-center gap-1.5 p-1 rounded-full bg-slate-900/5 border border-slate-200/80">
+        <div
+          role="tablist"
+          aria-label="Preview mode"
+          className="inline-flex items-center gap-1.5 p-1 rounded-full bg-slate-900/5 border border-slate-200/80"
+        >
           {demoVideo && (
             <button
               type="button"
-              onClick={() => {
-                setViewMode("video");
-                setIsPlaying(true);
-              }}
+              role="tab"
+              aria-selected={viewMode === "video"}
+              onClick={() => setViewMode("video")}
               className={`px-3.5 py-1.5 rounded-full text-xs font-mono font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
                 viewMode === "video"
                   ? "bg-primary text-white shadow-sm"
@@ -88,6 +113,8 @@ export function HeroMediaStage({
           )}
           <button
             type="button"
+            role="tab"
+            aria-selected={viewMode === "desktop"}
             onClick={() => setViewMode("desktop")}
             className={`px-3.5 py-1.5 rounded-full text-xs font-mono font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
               viewMode === "desktop"
@@ -101,6 +128,8 @@ export function HeroMediaStage({
           {mobileImage && (
             <button
               type="button"
+              role="tab"
+              aria-selected={viewMode === "mobile"}
               onClick={() => setViewMode("mobile")}
               className={`px-3.5 py-1.5 rounded-full text-xs font-mono font-bold transition-all flex items-center gap-1.5 cursor-pointer ${
                 viewMode === "mobile"
@@ -174,10 +203,14 @@ export function HeroMediaStage({
             )}
           </div>
 
-          <div className="hidden sm:flex items-center gap-1.5 text-[10px] font-mono font-bold uppercase tracking-wider text-slate-400">
-            <Sparkles className="w-3 h-3 text-primary" />
-            <span>30fps HD</span>
-          </div>
+          {demoVideo && viewMode === "video" ? (
+            <div className="hidden sm:flex items-center gap-1.5 text-[10px] font-mono font-bold uppercase tracking-wider text-slate-400">
+              <Sparkles className="w-3 h-3 text-primary" />
+              <span>30fps HD</span>
+            </div>
+          ) : (
+            <div className="hidden sm:block w-16" />
+          )}
         </div>
 
         {/* Viewport Content */}
@@ -205,7 +238,6 @@ export function HeroMediaStage({
               ref={videoRef}
               src={demoVideo}
               poster={coverImage}
-              autoPlay
               loop
               muted
               playsInline
@@ -243,9 +275,20 @@ export function CaseStudyScreenshotGallery({
   mobileImage,
 }: GalleryProps) {
   const [activeIndex, setActiveIndex] = useState<number | null>(null);
+  const [isMounted, setIsMounted] = useState(false);
+  const closeButtonRef = useRef<HTMLButtonElement | null>(null);
+  const openerRef = useRef<HTMLButtonElement | null>(null);
+
+  useEffect(() => {
+    setIsMounted(true);
+  }, []);
 
   useEffect(() => {
     if (activeIndex === null) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    closeButtonRef.current?.focus();
+
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") setActiveIndex(null);
       if (e.key === "ArrowRight") {
@@ -260,10 +303,101 @@ export function CaseStudyScreenshotGallery({
       }
     };
     window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
+    return () => {
+      window.removeEventListener("keydown", onKeyDown);
+      document.body.style.overflow = prevOverflow;
+      openerRef.current?.focus();
+    };
   }, [activeIndex, gallery.length]);
 
   if (!gallery.length) return null;
+
+  const lightbox = (
+    <AnimatePresence>
+      {activeIndex !== null && (
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          onClick={() => setActiveIndex(null)}
+          role="dialog"
+          aria-modal="true"
+          aria-label={`${title} screenshot gallery preview`}
+          className="fixed inset-0 z-[9999] bg-slate-950/90 backdrop-blur-md p-4 sm:p-8 flex items-center justify-center"
+        >
+          <motion.div
+            initial={{ scale: 0.96, opacity: 0 }}
+            animate={{ scale: 1, opacity: 1 }}
+            exit={{ scale: 0.96, opacity: 0 }}
+            onClick={(e) => e.stopPropagation()}
+            className="w-full max-w-6xl bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden shadow-2xl"
+          >
+            <div className="px-5 py-3.5 border-b border-slate-800 flex items-center justify-between gap-4">
+              <div className="flex items-center gap-2.5 min-w-0">
+                <span className="px-2.5 py-0.5 rounded-full bg-primary/20 text-primary text-[10px] font-mono font-bold uppercase tracking-wider shrink-0">
+                  {gallery[activeIndex].tag}
+                </span>
+                <span className="text-xs sm:text-sm text-slate-200 truncate">
+                  {gallery[activeIndex].caption}
+                </span>
+              </div>
+              <div className="flex items-center gap-2 shrink-0">
+                <span className="text-xs font-mono text-slate-400">
+                  {activeIndex + 1} / {gallery.length}
+                </span>
+                <button
+                  ref={closeButtonRef}
+                  type="button"
+                  onClick={() => setActiveIndex(null)}
+                  className="p-2 rounded-full bg-slate-800 text-slate-300 hover:bg-primary hover:text-white focus-visible:ring-2 focus-visible:ring-primary transition-colors cursor-pointer"
+                  aria-label="Close lightbox"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              </div>
+            </div>
+
+            <div className="relative aspect-[16/10] max-h-[75vh] w-full bg-black">
+              <Image
+                src={gallery[activeIndex].src}
+                alt={gallery[activeIndex].caption}
+                fill
+                className="object-contain"
+                sizes="95vw"
+              />
+
+              {gallery.length > 1 && (
+                <>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setActiveIndex(
+                        (activeIndex - 1 + gallery.length) % gallery.length
+                      )
+                    }
+                    className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-slate-900/85 border border-white/15 text-white hover:bg-primary focus-visible:ring-2 focus-visible:ring-primary transition-colors flex items-center justify-center cursor-pointer"
+                    aria-label="Previous screenshot"
+                  >
+                    <ChevronLeft className="w-5 h-5" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setActiveIndex((activeIndex + 1) % gallery.length)
+                    }
+                    className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-slate-900/85 border border-white/15 text-white hover:bg-primary focus-visible:ring-2 focus-visible:ring-primary transition-colors flex items-center justify-center cursor-pointer"
+                    aria-label="Next screenshot"
+                  >
+                    <ChevronRight className="w-5 h-5" />
+                  </button>
+                </>
+              )}
+            </div>
+          </motion.div>
+        </motion.div>
+      )}
+    </AnimatePresence>
+  );
 
   return (
     <div className="space-y-8">
@@ -272,8 +406,11 @@ export function CaseStudyScreenshotGallery({
           <button
             key={item.src}
             type="button"
-            onClick={() => setActiveIndex(idx)}
-            className={`group text-left rounded-2xl overflow-hidden border border-slate-200/80 bg-white shadow-sm hover:shadow-xl hover:border-primary/35 transition-all duration-300 cursor-pointer flex flex-col ${
+            onClick={(e) => {
+              openerRef.current = e.currentTarget;
+              setActiveIndex(idx);
+            }}
+            className={`group text-left rounded-2xl overflow-hidden border border-slate-200/80 bg-white shadow-sm hover:shadow-xl hover:border-primary/35 focus-visible:ring-2 focus-visible:ring-primary transition-all duration-300 cursor-pointer flex flex-col ${
               idx === 0 && gallery.length % 2 === 1 ? "md:col-span-2" : ""
             }`}
           >
@@ -306,7 +443,7 @@ export function CaseStudyScreenshotGallery({
               <p className="text-xs sm:text-sm text-slate-700 font-medium leading-relaxed">
                 {item.caption}
               </p>
-              <span className="text-[11px] font-mono font-bold text-slate-400 shrink-0">
+              <span className="text-[11px] font-mono font-bold text-slate-500 shrink-0">
                 0{idx + 1}
               </span>
             </div>
@@ -362,87 +499,7 @@ export function CaseStudyScreenshotGallery({
         </div>
       )}
 
-      {/* Fullscreen Lightbox */}
-      <AnimatePresence>
-        {activeIndex !== null && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            onClick={() => setActiveIndex(null)}
-            className="fixed inset-0 z-[100] bg-slate-950/90 backdrop-blur-md p-4 sm:p-8 flex items-center justify-center"
-          >
-            <motion.div
-              initial={{ scale: 0.96, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              exit={{ scale: 0.96, opacity: 0 }}
-              onClick={(e) => e.stopPropagation()}
-              className="w-full max-w-6xl bg-slate-900 border border-slate-800 rounded-3xl overflow-hidden shadow-2xl"
-            >
-              <div className="px-5 py-3.5 border-b border-slate-800 flex items-center justify-between gap-4">
-                <div className="flex items-center gap-2.5 min-w-0">
-                  <span className="px-2.5 py-0.5 rounded-full bg-primary/20 text-primary text-[10px] font-mono font-bold uppercase tracking-wider shrink-0">
-                    {gallery[activeIndex].tag}
-                  </span>
-                  <span className="text-xs sm:text-sm text-slate-200 truncate">
-                    {gallery[activeIndex].caption}
-                  </span>
-                </div>
-                <div className="flex items-center gap-2 shrink-0">
-                  <span className="text-xs font-mono text-slate-400">
-                    {activeIndex + 1} / {gallery.length}
-                  </span>
-                  <button
-                    type="button"
-                    onClick={() => setActiveIndex(null)}
-                    className="p-2 rounded-full bg-slate-800 text-slate-300 hover:bg-primary hover:text-white transition-colors cursor-pointer"
-                    aria-label="Close lightbox"
-                  >
-                    <X className="w-4 h-4" />
-                  </button>
-                </div>
-              </div>
-
-              <div className="relative aspect-[16/10] max-h-[75vh] w-full bg-black">
-                <Image
-                  src={gallery[activeIndex].src}
-                  alt={gallery[activeIndex].caption}
-                  fill
-                  className="object-contain"
-                  sizes="95vw"
-                />
-
-                {gallery.length > 1 && (
-                  <>
-                    <button
-                      type="button"
-                      onClick={() =>
-                        setActiveIndex(
-                          (activeIndex - 1 + gallery.length) % gallery.length
-                        )
-                      }
-                      className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-slate-900/85 border border-white/15 text-white hover:bg-primary transition-colors flex items-center justify-center cursor-pointer"
-                      aria-label="Previous screenshot"
-                    >
-                      <ChevronLeft className="w-5 h-5" />
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() =>
-                        setActiveIndex((activeIndex + 1) % gallery.length)
-                      }
-                      className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-slate-900/85 border border-white/15 text-white hover:bg-primary transition-colors flex items-center justify-center cursor-pointer"
-                      aria-label="Next screenshot"
-                    >
-                      <ChevronRight className="w-5 h-5" />
-                    </button>
-                  </>
-                )}
-              </div>
-            </motion.div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {isMounted && createPortal(lightbox, document.body)}
     </div>
   );
 }
