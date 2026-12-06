@@ -11,13 +11,13 @@ export const metadata: Metadata = {
     "software development",
   ],
   alternates: {
-    canonical: "https://www.believerssoftware.com/services/software-development",
+    canonical: "https://www.believerssoftware.com/services/software-development-company",
   },
   openGraph: {
     title: "Software Development Company | Custom Software | Believers Software",
     description:
       "Believers Software is a software development company building custom web apps, SaaS products and business software. Get a free project estimate.",
-    url: "https://www.believerssoftware.com/services/software-development",
+    url: "https://www.believerssoftware.com/services/software-development-company",
     siteName: "Believers Software",
     type: "website",
   },

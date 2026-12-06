@@ -93,7 +93,7 @@ export default function BlogSidebar({ onSearchChange, searchQuery = "" }: BlogSi
         <ul className="space-y-2.5 text-xs font-saira font-bold text-slate-700">
           <li>
             <Link
-              href="/services/web-development"
+              href="/services/website-design-development-company"
               className="flex items-center gap-2.5 p-2 rounded-lg hover:bg-slate-50 hover:text-primary transition-all group"
             >
               <Code className="w-4 h-4 text-primary group-hover:scale-110 transition-transform" />
@@ -102,7 +102,7 @@ export default function BlogSidebar({ onSearchChange, searchQuery = "" }: BlogSi
           </li>
           <li>
             <Link
-              href="/services/software-development"
+              href="/services/software-development-company"
               className="flex items-center gap-2.5 p-2 rounded-lg hover:bg-slate-50 hover:text-primary transition-all group"
             >
               <Terminal className="w-4 h-4 text-slate-600 group-hover:scale-110 transition-transform" />
@@ -111,7 +111,7 @@ export default function BlogSidebar({ onSearchChange, searchQuery = "" }: BlogSi
           </li>
           <li>
             <Link
-              href="/services/seo"
+              href="/services/seo-services"
               className="flex items-center gap-2.5 p-2 rounded-lg hover:bg-slate-50 hover:text-primary transition-all group"
             >
               <Search className="w-4 h-4 text-indigo-500 group-hover:scale-110 transition-transform" />

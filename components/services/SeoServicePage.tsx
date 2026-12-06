@@ -313,19 +313,19 @@ const whyUsCards = [
 
 const resultItems = [
   {
-    image: "/images/services/seo/result-local-service.webp",
+    image: "/images/services/seo-services/result-local-service.webp",
     alt: "SEO results for a local service business",
     title: "Local service business",
     desc: "Restructured site moved from page three to page one, with +140% organic traffic in 6 months.",
   },
   {
-    image: "/images/services/seo/result-woocommerce.webp",
+    image: "/images/services/seo-services/result-woocommerce.webp",
     alt: "SEO results for a WooCommerce store",
     title: "WooCommerce store",
     desc: "Plugin-heavy store rebuilt on a lean theme. Pages are 62% faster, helping rankings and checkout.",
   },
   {
-    image: "/images/services/seo/result-saas.webp",
+    image: "/images/services/seo-services/result-saas.webp",
     alt: "SEO results for a SaaS website",
     title: "SaaS website",
     desc: "Rebuilt in Next.js with clean technical SEO. Load time now under 1.5 seconds.",
@@ -546,7 +546,7 @@ export default function SeoServicePage() {
               <figure className="relative rounded-3xl overflow-hidden border border-white/15 bg-slate-900/60 shadow-2xl shadow-black/40 p-2">
                 <div className="rounded-2xl overflow-hidden bg-slate-950">
                   <Image
-                    src="/images/services/seo/hero-seo-services.webp"
+                    src="/images/services/seo-services/hero-seo-services.webp"
                     width={840}
                     height={640}
                     alt="SEO services and SEO company team analysing organic traffic"
@@ -842,7 +842,7 @@ export default function SeoServicePage() {
               <figure className="rounded-3xl overflow-hidden border border-slate-200/90 bg-white shadow-xl shadow-slate-200/50 p-2">
                 <div className="rounded-2xl overflow-hidden">
                   <Image
-                    src="/images/services/seo/seo-audit-overview.webp"
+                    src="/images/services/seo-services/seo-audit-overview.webp"
                     width={600}
                     height={480}
                     alt="SEO audit report on a laptop"
@@ -911,7 +911,7 @@ export default function SeoServicePage() {
           <figure className="rounded-3xl overflow-hidden border border-slate-200/90 bg-slate-900 shadow-xl shadow-slate-200/50 p-2 mb-8">
             <div className="rounded-2xl overflow-hidden">
               <Image
-                src="/images/services/seo/technical-seo.webp"
+                src="/images/services/seo-services/technical-seo.webp"
                 width={1200}
                 height={480}
                 alt="Technical SEO audit of site speed and indexing"
@@ -1032,7 +1032,7 @@ export default function SeoServicePage() {
           <figure className="rounded-3xl overflow-hidden border border-slate-200/90 bg-white shadow-xl shadow-slate-200/50 p-2 mb-8">
             <div className="rounded-2xl overflow-hidden">
               <Image
-                src="/images/services/seo/local-seo.webp"
+                src="/images/services/seo-services/local-seo.webp"
                 width={1200}
                 height={480}
                 alt="Local SEO Google Business Profile and map results"

@@ -12,14 +12,14 @@ export const metadata: Metadata = {
     "digital marketing company",
   ],
   alternates: {
-    canonical: "https://www.believerssoftware.com/services/digital-marketing",
+    canonical: "https://www.believerssoftware.com/services/digital-marketing-services",
   },
   openGraph: {
     title:
       "Digital Marketing Services | Digital Marketing Company | Believers Software",
     description:
       "Believers Software is a digital marketing company offering SEO, paid ads, social media, content and email marketing. Get a free digital marketing plan.",
-    url: "https://www.believerssoftware.com/services/digital-marketing",
+    url: "https://www.believerssoftware.com/services/digital-marketing-services",
     siteName: "Believers Software",
     type: "website",
   },

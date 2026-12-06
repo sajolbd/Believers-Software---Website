@@ -42,7 +42,7 @@ const serviceData: Record<
     widgetType: "web-dev" | "seo" | "marketing" | "security" | "maintenance";
   }
 > = {
-  "web-development": {
+  "website-design-development-company": {
     title: "Website Design & Development",
     num: "SERVICE 01",
     icon: <Code className="w-8 h-8 text-primary" />,
@@ -101,7 +101,7 @@ const serviceData: Record<
     ],
     widgetType: "seo",
   },
-  "digital-marketing": {
+  "digital-marketing-services": {
     title: "Digital Marketing Services — Social Media & Paid Advertising",
     num: "SERVICE 03",
     icon: <Megaphone className="w-8 h-8 text-[#3FC7B0]" />,

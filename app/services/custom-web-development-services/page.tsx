@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import CustomWebDevelopmentServicePage from "components/services/CustomWebDevelopmentServicePage";
 import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "lib/seo";
 
-const pageUrl = `${SITE_URL}/services/custom-web-development`;
+const pageUrl = `${SITE_URL}/services/custom-web-development-services`;
 
 export const metadata: Metadata = {
   title:

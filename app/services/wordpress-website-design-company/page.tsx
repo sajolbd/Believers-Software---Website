@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import WordPressWebsiteDevelopmentServicePage from "components/services/WordPressWebsiteDevelopmentServicePage";
 import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "lib/seo";
 
-const pageUrl = `${SITE_URL}/services/wordpress-website-development`;
+const pageUrl = `${SITE_URL}/services/wordpress-website-design-company`;
 
 export const metadata: Metadata = {
   title:

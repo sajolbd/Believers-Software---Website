@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
 
 export default function MaintenanceRedirectPage() {
-  redirect("/services/website-maintenance");
+  redirect("/services/website-maintenance-services");
 }

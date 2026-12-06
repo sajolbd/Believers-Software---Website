@@ -7,13 +7,13 @@ export const metadata: Metadata = {
     "Believers Software is an SEO company offering technical SEO, on-page, local SEO and link building. Get a free SEO audit and a clear plan.",
   keywords: ["SEO services", "SEO service", "SEO company"],
   alternates: {
-    canonical: "https://www.believerssoftware.com/services/seo",
+    canonical: "https://www.believerssoftware.com/services/seo-services",
   },
   openGraph: {
     title: "SEO Services | SEO Company | Believers Software",
     description:
       "Believers Software is an SEO company offering technical SEO, on-page, local SEO and link building. Get a free SEO audit and a clear plan.",
-    url: "https://www.believerssoftware.com/services/seo",
+    url: "https://www.believerssoftware.com/services/seo-services",
     siteName: "Believers Software",
     type: "website",
   },

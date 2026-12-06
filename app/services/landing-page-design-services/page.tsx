@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LandingPageDesignServicePage from "components/services/LandingPageDesignServicePage";
 import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "lib/seo";
 
-const pageUrl = `${SITE_URL}/services/landing-page-design`;
+const pageUrl = `${SITE_URL}/services/landing-page-design-services`;
 
 export const metadata: Metadata = {
   title:

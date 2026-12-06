@@ -88,26 +88,26 @@ export default function Header() {
         category: "Website Design & Development",
         icon: <Code className="w-4 h-4 text-primary" />,
         items: [
-          { name: "Custom Website Design", href: "/services/custom-website-design" },
-          { name: "Business Website Design", href: "/services/business-website-design" },
-          { name: "WordPress Website Development", href: "/services/wordpress-website-development" },
-          { name: "E-commerce Website Development", href: "/services/e-commerce-website-development" },
-          { name: "Custom Web Development", href: "/services/custom-web-development" },
-          { name: "Website Redesign", href: "/services/website-redesign" },
-          { name: "Landing Page Design", href: "/services/landing-page-design" },
+          { name: "Custom Website Design", href: "/services/custom-website-design-agency" },
+          { name: "Business Website Design", href: "/services/business-website-design-services" },
+          { name: "WordPress Website Development", href: "/services/wordpress-website-design-company" },
+          { name: "E-commerce Website Development", href: "/services/ecommerce-website-development-company" },
+          { name: "Custom Web Development", href: "/services/custom-web-development-services" },
+          { name: "Website Redesign", href: "/services/website-redesign-services" },
+          { name: "Landing Page Design", href: "/services/landing-page-design-services" },
         ],
       },
       softwareDev: {
         category: "Software Development",
         icon: <Terminal className="w-4 h-4 text-primary" />,
         items: [
-          { name: "Custom Software Development", href: "/services/software-development" },
-          { name: "SaaS Development", href: "/services/software-development#saas" },
-          { name: "Web Application Development", href: "/services/software-development#webapp" },
-          { name: "CRM Development", href: "/services/software-development#crm" },
-          { name: "ERP Development", href: "/services/software-development#erp" },
-          { name: "API Development & Integration", href: "/services/software-development#api" },
-          { name: "Business Software Development", href: "/services/software-development#business" },
+          { name: "Custom Software Development", href: "/services/software-development-company" },
+          { name: "SaaS Development", href: "/services/software-development-company#saas" },
+          { name: "Web Application Development", href: "/services/software-development-company#webapp" },
+          { name: "CRM Development", href: "/services/software-development-company#crm" },
+          { name: "ERP Development", href: "/services/software-development-company#erp" },
+          { name: "API Development & Integration", href: "/services/software-development-company#api" },
+          { name: "Business Software Development", href: "/services/software-development-company#business" },
         ],
       },
     },
@@ -138,9 +138,9 @@ export default function Header() {
         category: "WordPress Security",
         icon: <Lock className="w-4 h-4 text-rose-500" />,
         items: [
-          { name: "WordPress Security", href: "/services/wordpress-security" },
-          { name: "WordPress Malware Removal", href: "/services/wordpress-security#malware" },
-          { name: "Website Maintenance", href: "/services/website-maintenance" },
+          { name: "WordPress Security", href: "/services/wordpress-security-malware-removal-service" },
+          { name: "WordPress Malware Removal", href: "/services/wordpress-security-malware-removal-service#malware" },
+          { name: "Website Maintenance", href: "/services/website-maintenance-services" },
         ],
       },
     },
@@ -151,20 +151,20 @@ export default function Header() {
         advertising: {
           title: "Advertising",
           items: [
-            { name: "Google Ads Management", href: "/services/digital-marketing#google-ads" },
-            { name: "Meta Ads Management", href: "/services/digital-marketing#meta-ads" },
-            { name: "PPC Advertising", href: "/services/digital-marketing#ppc" },
-            { name: "Conversion Rate Optimization", href: "/services/digital-marketing#cro" },
+            { name: "Google Ads Management", href: "/services/digital-marketing-services#google-ads" },
+            { name: "Meta Ads Management", href: "/services/digital-marketing-services#meta-ads" },
+            { name: "PPC Advertising", href: "/services/digital-marketing-services#ppc" },
+            { name: "Conversion Rate Optimization", href: "/services/digital-marketing-services#cro" },
           ],
         },
         growth: {
           title: "Growth & Content",
           items: [
-            { name: "Social Media Marketing", href: "/services/digital-marketing#smm" },
-            { name: "Social Media Management", href: "/services/digital-marketing#management" },
-            { name: "Content Marketing", href: "/services/digital-marketing#content" },
-            { name: "Email Marketing", href: "/services/digital-marketing#email" },
-            { name: "Lead Generation", href: "/services/digital-marketing#lead-gen" },
+            { name: "Social Media Marketing", href: "/services/digital-marketing-services#smm" },
+            { name: "Social Media Management", href: "/services/digital-marketing-services#management" },
+            { name: "Content Marketing", href: "/services/digital-marketing-services#content" },
+            { name: "Email Marketing", href: "/services/digital-marketing-services#email" },
+            { name: "Lead Generation", href: "/services/digital-marketing-services#lead-gen" },
           ],
         },
       },
@@ -175,16 +175,16 @@ export default function Header() {
         icon: <Search className="w-4 h-4 text-indigo-500" />,
         title: "Core SEO",
         items: [
-          { name: "SEO Services", href: "/services/seo" },
-          { name: "SEO Audit", href: "/services/seo#audit" },
-          { name: "Technical SEO", href: "/services/seo#technical" },
-          { name: "On-Page SEO", href: "/services/seo#on-page" },
-          { name: "Off-Page SEO", href: "/services/seo#off-page" },
-          { name: "Local SEO", href: "/services/seo#local" },
-          { name: "E-commerce SEO", href: "/services/seo#ecommerce" },
-          { name: "WordPress SEO", href: "/services/seo#wordpress" },
-          { name: "International SEO", href: "/services/seo#international" },
-          { name: "Content SEO", href: "/services/seo#content" },
+          { name: "SEO Services", href: "/services/seo-services" },
+          { name: "SEO Audit", href: "/services/seo-services#audit" },
+          { name: "Technical SEO", href: "/services/seo-services#technical" },
+          { name: "On-Page SEO", href: "/services/seo-services#on-page" },
+          { name: "Off-Page SEO", href: "/services/seo-services#off-page" },
+          { name: "Local SEO", href: "/services/seo-services#local" },
+          { name: "E-commerce SEO", href: "/services/seo-services#ecommerce" },
+          { name: "WordPress SEO", href: "/services/seo-services#wordpress" },
+          { name: "International SEO", href: "/services/seo-services#international" },
+          { name: "Content SEO", href: "/services/seo-services#content" },
         ],
       },
       aiSearch: {
@@ -192,12 +192,12 @@ export default function Header() {
         badge: "NEW",
 
         items: [
-          { name: "AI Search Optimization", href: "/services/seo#ai-search" },
-          { name: "Generative Engine Optimization (GEO)", href: "/services/seo#geo" },
-          { name: "Answer Engine Optimization (AEO)", href: "/services/seo#aeo" },
-          { name: "AI Overview Optimization", href: "/services/seo#ai-overview" },
-          { name: "AI Mode Optimization", href: "/services/seo#ai-mode" },
-          { name: "ChatGPT SEO", href: "/services/seo#chatgpt-seo" },
+          { name: "AI Search Optimization", href: "/services/seo-services#ai-search" },
+          { name: "Generative Engine Optimization (GEO)", href: "/services/seo-services#geo" },
+          { name: "Answer Engine Optimization (AEO)", href: "/services/seo-services#aeo" },
+          { name: "AI Overview Optimization", href: "/services/seo-services#ai-overview" },
+          { name: "AI Mode Optimization", href: "/services/seo-services#ai-mode" },
+          { name: "ChatGPT SEO", href: "/services/seo-services#chatgpt-seo" },
         ],
       },
     },
@@ -503,7 +503,7 @@ export default function Header() {
                     {/* Website Design & Development */}
                     <div>
                       <Link
-                        href="/services/web-development"
+                        href="/services/website-design-development-company"
                         onClick={() => setActiveDropdown(null)}
                         className="flex items-center gap-2 pb-2 mb-2.5 border-b border-orange-200/60 font-saira font-bold text-xs uppercase tracking-wider text-slate-900 hover:text-primary transition-colors"
                       >
@@ -528,7 +528,7 @@ export default function Header() {
                     {/* Software Development */}
                     <div>
                       <Link
-                        href="/services/software-development"
+                        href="/services/software-development-company"
                         onClick={() => setActiveDropdown(null)}
                         className="flex items-center gap-2 pb-2 mb-2.5 border-b border-orange-200/60 font-saira font-bold text-xs uppercase tracking-wider text-slate-900 hover:text-primary transition-colors"
                       >
@@ -605,7 +605,7 @@ export default function Header() {
                     {/* WordPress Security */}
                     <div>
                       <Link
-                        href="/services/wordpress-security"
+                        href="/services/wordpress-security-malware-removal-service"
                         onClick={() => setActiveDropdown(null)}
                         className="flex items-center gap-2 pb-2 mb-2.5 border-b border-orange-200/60 font-saira font-bold text-xs uppercase tracking-wider text-slate-900 hover:text-primary transition-colors"
                       >
@@ -631,7 +631,7 @@ export default function Header() {
                   {/* Col 3: Digital Marketing */}
                   <div>
                     <Link
-                      href="/services/digital-marketing"
+                      href="/services/digital-marketing-services"
                       onClick={() => setActiveDropdown(null)}
                       className="flex items-center gap-2 pb-2 mb-2.5 border-b border-orange-200/60 font-saira font-bold text-xs uppercase tracking-wider text-slate-900 hover:text-primary transition-colors"
                     >
@@ -687,7 +687,7 @@ export default function Header() {
                     {/* Core SEO */}
                     <div>
                       <Link
-                        href="/services/seo"
+                        href="/services/seo-services"
                         onClick={() => setActiveDropdown(null)}
                         className="flex items-center gap-2 pb-2 mb-2 border-b border-orange-200/60 font-saira font-bold text-xs uppercase tracking-wider text-slate-900 hover:text-primary transition-colors"
                       >
@@ -828,7 +828,7 @@ export default function Header() {
                               {/* Web Dev */}
                               <div>
                                 <Link
-                                  href="/services/web-development"
+                                  href="/services/website-design-development-company"
                                   onClick={() => setIsOpen(false)}
                                   className="block font-mono text-[10px] text-slate-500 hover:text-primary uppercase tracking-widest font-bold mb-1 transition-colors"
                                 >
@@ -849,7 +849,7 @@ export default function Header() {
                               {/* Software Dev */}
                               <div>
                                 <Link
-                                  href="/services/software-development"
+                                  href="/services/software-development-company"
                                   onClick={() => setIsOpen(false)}
                                   className="block font-mono text-[10px] text-slate-500 hover:text-primary uppercase tracking-widest font-bold mb-1 transition-colors"
                                 >
@@ -897,7 +897,7 @@ export default function Header() {
                               {/* Security */}
                               <div>
                                 <Link
-                                  href="/services/wordpress-security"
+                                  href="/services/wordpress-security-malware-removal-service"
                                   onClick={() => setIsOpen(false)}
                                   className="block font-mono text-[10px] text-slate-500 hover:text-primary uppercase tracking-widest font-bold mb-1 transition-colors"
                                 >
@@ -918,7 +918,7 @@ export default function Header() {
                               {/* Marketing */}
                               <div>
                                 <Link
-                                  href="/services/digital-marketing"
+                                  href="/services/digital-marketing-services"
                                   onClick={() => setIsOpen(false)}
                                   className="block font-mono text-[10px] text-slate-500 hover:text-primary uppercase tracking-widest font-bold mb-1 transition-colors"
                                 >
@@ -949,7 +949,7 @@ export default function Header() {
                               {/* SEO & AI Search */}
                               <div>
                                 <Link
-                                  href="/services/seo"
+                                  href="/services/seo-services"
                                   onClick={() => setIsOpen(false)}
                                   className="block font-mono text-[10px] text-slate-500 hover:text-primary uppercase tracking-widest font-bold mb-1 transition-colors"
                                 >

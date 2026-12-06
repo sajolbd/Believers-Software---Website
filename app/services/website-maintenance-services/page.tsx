@@ -12,14 +12,14 @@ export const metadata: Metadata = {
     "website maintenance service",
   ],
   alternates: {
-    canonical: "https://www.believerssoftware.com/services/website-maintenance",
+    canonical: "https://www.believerssoftware.com/services/website-maintenance-services",
   },
   openGraph: {
     title:
       "Website Maintenance Services | Website Maintenance Service | Believers Software",
     description:
       "Believers Software provides website maintenance services: updates, security, backups, speed, monitoring and content changes. Get a free website health check.",
-    url: "https://www.believerssoftware.com/services/website-maintenance",
+    url: "https://www.believerssoftware.com/services/website-maintenance-services",
     siteName: "Believers Software",
     type: "website",
   },

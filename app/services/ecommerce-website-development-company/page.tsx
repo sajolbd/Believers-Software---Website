@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import EcommerceWebsiteDevelopmentServicePage from "components/services/EcommerceWebsiteDevelopmentServicePage";
 import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "lib/seo";
 
-const pageUrl = `${SITE_URL}/services/e-commerce-website-development`;
+const pageUrl = `${SITE_URL}/services/ecommerce-website-development-company`;
 
 export const metadata: Metadata = {
   title:
