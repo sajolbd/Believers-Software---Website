@@ -34,39 +34,39 @@ export default function Footer() {
             </h5>
             <ul className="flex flex-col gap-2.5 text-sm">
               <li>
-                <a href="#web-dev" className="hover:text-primary transition-colors duration-150">
+                <Link href="/services/website-design-development-company" className="hover:text-primary transition-colors duration-150">
                   Website Design &amp; Development
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#maintenance" className="hover:text-primary transition-colors duration-150">
+                <Link href="/services/website-maintenance-services" className="hover:text-primary transition-colors duration-150">
                   Website Maintenance
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#seo" className="hover:text-primary transition-colors duration-150">
+                <Link href="/services/seo-services" className="hover:text-primary transition-colors duration-150">
                   SEO Services
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#marketing" className="hover:text-primary transition-colors duration-150">
+                <Link href="/services/digital-marketing-services" className="hover:text-primary transition-colors duration-150">
                   Digital Marketing
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#security" className="hover:text-primary transition-colors duration-150">
+                <Link href="/services/wordpress-security-malware-removal-service" className="hover:text-primary transition-colors duration-150">
                   Security &amp; Malware Removal
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#software-dev" className="hover:text-primary transition-colors duration-150">
+                <Link href="/services/software-development-company" className="hover:text-primary transition-colors duration-150">
                   Software Development
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#mobile-apps" className="hover:text-primary transition-colors duration-150">
+                <Link href="/services/mobile-app-development" className="hover:text-primary transition-colors duration-150">
                   Mobile App Development
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
