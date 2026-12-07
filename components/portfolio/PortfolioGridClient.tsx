@@ -7,7 +7,14 @@ import {
   PORTFOLIO_PROJECTS,
 } from "lib/portfolioData";
 
-export default function PortfolioGridClient() {
+interface PortfolioGridClientProps {
+  /** Passed through to each ProjectCard ("case-study" shows both links, "project" shows only Live Link). */
+  cardVariant?: "case-study" | "project";
+}
+
+export default function PortfolioGridClient({
+  cardVariant = "case-study",
+}: PortfolioGridClientProps) {
   const [activeCategory, setActiveCategory] = useState<string>("All");
 
   const visibleCategories = PORTFOLIO_CATEGORIES.filter((cat) => {
@@ -65,7 +72,11 @@ export default function PortfolioGridClient() {
         className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7"
       >
         {filtered.map((project) => (
-          <ProjectCard key={project.slug} project={project} />
+          <ProjectCard
+            key={project.slug}
+            project={project}
+            variant={cardVariant}
+          />
         ))}
       </div>
     </div>

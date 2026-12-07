@@ -8,7 +8,7 @@ import {
   PORTFOLIO_CATEGORIES,
   PORTFOLIO_PROJECTS,
 } from "lib/portfolioData";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 export default function Portfolio() {
   const [activeCategory, setActiveCategory] = useState<string>("All");
@@ -28,6 +28,9 @@ export default function Portfolio() {
       ? PORTFOLIO_PROJECTS
       : PORTFOLIO_PROJECTS.filter((p) => p.categorySlug === activeCategory);
 
+  // Home section previews a maximum of 3 projects; the full list lives on /projects.
+  const previewProjects = filteredProjects.slice(0, 3);
+
   return (
     <section
       className="py-12 bg-gradient-to-b from-white via-slate-50/50 to-white relative z-10 overflow-hidden"
@@ -39,33 +42,14 @@ export default function Portfolio() {
 
       <Container>
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12">
-          <div className="max-w-2xl">
-            <div className="text-xs font-mono font-bold tracking-widest text-primary uppercase mb-3 flex items-center gap-2">
-              <span className="w-5 h-[2px] bg-primary" />
-              Selected Case Studies
-            </div>
-            <h2 className="text-2xl xs:text-3xl sm:text-4xl lg:text-[40px] font-saira font-bold text-slate-900 leading-tight">
-              Recent projects across design, development &amp; growth.
-            </h2>
+        <div className="max-w-2xl mb-10 sm:mb-12">
+          <div className="text-xs font-mono font-bold tracking-widest text-primary uppercase mb-3 flex items-center gap-2">
+            <span className="w-5 h-[2px] bg-primary" />
+            Selected Case Studies
           </div>
-
-          <div className="flex flex-wrap items-center gap-3 self-start md:self-auto">
-            <div className="hidden sm:flex items-center gap-2 bg-slate-100/80 p-1.5 rounded-full border border-slate-200/60">
-              <span className="px-3 py-1 rounded-full bg-white text-slate-900 text-xs font-mono font-bold shadow-sm flex items-center gap-1.5">
-                <Sparkles className="w-3.5 h-3.5 text-primary" />
-                {PORTFOLIO_PROJECTS.length} Case Studies
-              </span>
-            </div>
-
-            <Link
-              href="/portfolio"
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-slate-900 hover:bg-primary text-white text-xs font-mono font-bold transition-colors shadow-sm"
-            >
-              <span>Explore All</span>
-              <ArrowRight className="w-3.5 h-3.5" />
-            </Link>
-          </div>
+          <h2 className="text-2xl xs:text-3xl sm:text-4xl lg:text-[40px] font-saira font-bold text-slate-900 leading-tight">
+            Recent projects across design, development &amp; growth.
+          </h2>
         </div>
 
         {/* Category Filter Pills */}
@@ -105,9 +89,20 @@ export default function Portfolio() {
           data-portfolio-grid
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
         >
-          {filteredProjects.map((project) => (
+          {previewProjects.map((project) => (
             <ProjectCard key={project.slug} project={project} />
           ))}
+        </div>
+
+        {/* View All Projects CTA */}
+        <div className="mt-10 sm:mt-12 flex justify-center">
+          <Link
+            href="/projects"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-slate-900 hover:bg-primary text-white text-xs sm:text-sm font-saira font-bold uppercase tracking-wider transition-all duration-300 shadow-md shadow-slate-900/15 hover:shadow-lg hover:shadow-primary/25 hover:-translate-y-0.5"
+          >
+            <span>View All Projects</span>
+            <ArrowRight className="w-4 h-4" />
+          </Link>
         </div>
       </Container>
     </section>

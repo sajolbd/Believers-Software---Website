@@ -36,6 +36,8 @@ export const metadata: Metadata = {
     "WooCommerce",
     "React",
     "Next.js",
+    "Software Development",
+    "Mobile App Development",
     "SEO Services",
     "WordPress Security",
     "Website Maintenance",

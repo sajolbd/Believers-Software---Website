@@ -7,6 +7,7 @@ import {
   ShieldAlert,
   Wrench,
   Terminal,
+  Smartphone,
   Sparkles,
   ArrowRight,
   ChevronRight,
@@ -66,6 +67,14 @@ export default function Services({ showBottomCta = true }: ServicesProps) {
       icon: <Terminal className="w-6 h-6 text-blue-600" />,
       badgeColor: "from-blue-500/20 via-indigo-500/10 to-transparent text-blue-600 border-blue-500/30",
     },
+    {
+      num: "07",
+      title: "Mobile App Development",
+      desc: "Native Android & iOS apps and cross-platform Flutter & React Native builds — designed, engineered, and shipped alongside your web platform by the same team.",
+      href: "/services/mobile-app-development",
+      icon: <Smartphone className="w-6 h-6 text-violet-600" />,
+      badgeColor: "from-violet-500/20 via-purple-500/10 to-transparent text-violet-600 border-violet-500/30",
+    },
   ];
 
   return (
@@ -83,7 +92,7 @@ export default function Services({ showBottomCta = true }: ServicesProps) {
             </span>
           </div>
           <h2 className="text-2xl xs:text-3xl sm:text-4xl lg:text-[44px] xl:text-[48px] font-saira font-bold text-slate-900 leading-[1.18] tracking-tight mb-6">
-            Six services. <span className="text-primary">One accountable team.</span>
+            Seven services. <span className="text-primary">One accountable team.</span>
           </h2>
           <p className="text-slate-600 leading-relaxed text-base sm:text-lg">
             Most agencies hand your website design and development off to one team,

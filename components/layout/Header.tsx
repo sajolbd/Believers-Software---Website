@@ -18,7 +18,7 @@ import {
   Search,
   Megaphone,
   Briefcase,
-  MessageSquare,
+  Layers,
   Zap,
   Users,
   Sparkles,
@@ -212,21 +212,21 @@ export default function Header() {
       type: "services",
     },
     {
-      name: "Work",
+      name: "Our Work",
       href: "/portfolio",
       hasMenu: true,
       workItems: [
         {
-          name: "Featured Case Studies",
-          desc: "Explore custom web applications and business site redesigns.",
-          href: "/portfolio",
+          name: "Projects",
+          desc: "Browse every live website, store, and platform we have designed and shipped.",
+          href: "/projects",
           icon: <Briefcase className="w-5 h-5 text-primary" />,
         },
         {
-          name: "Client Testimonials",
-          desc: "See how we help businesses solve technical and growth challenges.",
-          href: "/testimonials",
-          icon: <MessageSquare className="w-5 h-5 text-indigo-500" />,
+          name: "Case Studies",
+          desc: "Deep dives into the strategy, engineering, and results behind each build.",
+          href: "/portfolio",
+          icon: <Layers className="w-5 h-5 text-indigo-500" />,
         },
       ],
     },
@@ -336,7 +336,7 @@ export default function Header() {
 
                 {/* Work & Why Us Dropdowns (Positioned relative to item) */}
                 <AnimatePresence>
-                  {activeDropdown === item.name && item.name === "Work" && item.workItems && (
+                  {activeDropdown === item.name && item.name === "Our Work" && item.workItems && (
                     <motion.div
                       initial={{ opacity: 0, y: 12, scale: 0.98 }}
                       animate={{ opacity: 1, y: 0, scale: 1 }}
@@ -984,7 +984,7 @@ export default function Header() {
                             </div>
                           )}
 
-                          {item.name === "Work" && item.workItems && (
+                          {item.name === "Our Work" && item.workItems && (
                             <>
                               {item.workItems.map((sub, i) => (
                                 <Link

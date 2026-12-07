@@ -8,6 +8,8 @@ import {
   Megaphone,
   ShieldAlert,
   Wrench,
+  Terminal,
+  Smartphone,
   CheckCircle2,
   Globe,
   Layers,
@@ -28,6 +30,8 @@ export default function ServiceDetails() {
     { id: "marketing", name: "03. Digital Marketing", icon: <Megaphone className="w-4 h-4" /> },
     { id: "security", name: "04. Security", icon: <ShieldAlert className="w-4 h-4" /> },
     { id: "maintenance", name: "05. Maintenance", icon: <Wrench className="w-4 h-4" /> },
+    { id: "software-dev", name: "06. Software Dev", icon: <Terminal className="w-4 h-4" /> },
+    { id: "mobile-apps", name: "07. Mobile Apps", icon: <Smartphone className="w-4 h-4" /> },
   ];
 
   return (
@@ -648,6 +652,232 @@ export default function ServiceDetails() {
                 ].map((li, i) => (
                   <li key={i} className="flex items-start gap-3 text-sm font-semibold text-slate-800">
                     <div className="w-5 h-5 rounded-full bg-amber-500/15 text-amber-600 flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <CheckCircle2 className="w-3.5 h-3.5" />
+                    </div>
+                    <span>{li}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </Container>
+      </section>
+
+      {/* ================= SERVICE 06: SOFTWARE DEVELOPMENT ================= */}
+      <section className="py-14 sm:py-20 md:py-24 bg-white border-b border-slate-100 relative" id="software-dev">
+        <Container>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+            {/* Text side (Left on desktop) */}
+            <div className="lg:col-span-7">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 text-blue-600 font-mono text-xs font-bold uppercase tracking-widest mb-4 border border-blue-500/20">
+                <Terminal className="w-3.5 h-3.5" /> Service 06
+              </div>
+              <h3 className="text-2xl sm:text-3xl lg:text-4xl xl:text-[42px] font-saira font-bold text-slate-900 leading-tight tracking-tight mb-6">
+                Software Development
+              </h3>
+              <p className="text-slate-600 leading-relaxed mb-4 text-base sm:text-lg">
+                When an off-the-shelf tool can&apos;t run your business, we build the software that can. Custom web applications, SaaS products, internal dashboards, CRMs, ERPs, customer portals, and API integrations — scoped around your actual workflows instead of forcing your team to adapt to generic software.
+              </p>
+              <p className="text-slate-600 leading-relaxed mb-6">
+                Every build ships with clean, documented code, role-based access control, and 100% source code ownership, so the product — and everything it learns about your business — stays yours. From multi-tenant SaaS platforms to internal tools that replace spreadsheets, we engineer software that scales with you.
+              </p>
+
+              {/* Callout card */}
+              <div className="p-6 rounded-2xl bg-white border border-slate-200/90 mb-8 border-l-4 border-l-blue-500">
+                <p className="text-sm font-semibold text-slate-800 leading-relaxed">
+                  This service fits you if:{" "}
+                  <span className="text-slate-600 font-normal">
+                    your team is running operations on spreadsheets or disconnected tools, you need a SaaS product or customer portal built from the ground up, or you need custom software that integrates with the systems you already use.
+                  </span>
+                </p>
+              </div>
+
+              <ul className="flex flex-col gap-3.5">
+                {[
+                  "Custom web applications, SaaS platforms & CRMs",
+                  "Multi-tenant architecture with role-based access",
+                  "API development & third-party integrations",
+                  "100% source code ownership & documentation",
+                ].map((li, i) => (
+                  <li key={i} className="flex items-start gap-3 text-sm font-semibold text-slate-800">
+                    <div className="w-5 h-5 rounded-full bg-blue-500/15 text-blue-600 flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <CheckCircle2 className="w-3.5 h-3.5" />
+                    </div>
+                    <span>{li}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* Scope side & UI Visual Widget (Right on desktop) */}
+            <div className="lg:col-span-5 space-y-6">
+              {/* System Architecture Widget */}
+              <div className="rounded-3xl bg-slate-900 border border-slate-800 shadow-2xl overflow-hidden text-white font-mono text-xs">
+                <div className="px-4 sm:px-5 py-3.5 bg-slate-950 border-b border-slate-800 flex flex-wrap items-center justify-between gap-2">
+                  <span className="text-slate-400 text-[11px] font-semibold flex items-center gap-1.5">
+                    <Terminal className="w-3.5 h-3.5 text-blue-400" /> system.architecture
+                  </span>
+                  <span className="text-[10px] px-2 py-0.5 rounded bg-blue-500/20 text-blue-400 font-bold">SaaS READY</span>
+                </div>
+                <div className="p-4 sm:p-6 space-y-3 bg-slate-900/90 text-slate-300 leading-relaxed text-[11px] sm:text-[12px] overflow-x-auto">
+                  <div className="p-2.5 rounded-lg bg-slate-800/70 flex items-center justify-between">
+                    <span>Multi-Tenant Core</span>
+                    <span className="text-emerald-400 font-bold">ISOLATED</span>
+                  </div>
+                  <div className="p-2.5 rounded-lg bg-slate-800/70 flex items-center justify-between">
+                    <span>RBAC & Audit Logs</span>
+                    <span className="text-emerald-400 font-bold">ENABLED</span>
+                  </div>
+                  <div className="p-2.5 rounded-lg bg-slate-800/70 flex items-center justify-between">
+                    <span>API Layer</span>
+                    <span className="text-blue-400 font-bold">REST / WEBHOOKS</span>
+                  </div>
+                  <div className="p-2.5 rounded-lg bg-slate-800/70 flex items-center justify-between">
+                    <span>Source Code Rights</span>
+                    <span className="text-primary font-bold">100% YOURS</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Scope Table */}
+              <div className="p-6 sm:p-8 rounded-3xl bg-white border border-slate-200/80 shadow-sm relative overflow-hidden">
+                <div className="flex flex-wrap items-center justify-between gap-2 pb-5 border-b border-slate-100 mb-6">
+                  <div className="flex items-center gap-2.5">
+                    <span className="w-2.5 h-2.5 rounded-full bg-blue-500 animate-pulse" />
+                    <h5 className="font-mono text-xs font-bold text-slate-800 uppercase tracking-widest">
+                      Development Scope
+                    </h5>
+                  </div>
+                  <span className="font-mono text-[11px] font-bold text-blue-600 bg-blue-500/10 border border-blue-500/20 px-2.5 py-1 rounded-full">
+                    FULL OWNERSHIP
+                  </span>
+                </div>
+
+                <div className="flex flex-col gap-4 text-xs sm:text-sm font-mono">
+                  <div className="flex justify-between items-center gap-3 py-2.5 border-b border-dashed border-slate-200/80">
+                    <span className="text-slate-500">Product type</span>
+                    <span className="text-primary font-bold text-right">SaaS / Web App / CRM</span>
+                  </div>
+                  <div className="flex justify-between items-center gap-3 py-2.5 border-b border-dashed border-slate-200/80">
+                    <span className="text-slate-500">Architecture</span>
+                    <span className="text-[#3FC7B0] font-bold text-right">Multi-Tenant RBAC</span>
+                  </div>
+                  <div className="flex justify-between items-center gap-3 py-2.5 border-b border-dashed border-slate-200/80">
+                    <span className="text-slate-500">Integrations</span>
+                    <span className="text-slate-800 font-semibold text-right">APIs & Webhooks</span>
+                  </div>
+                  <div className="flex justify-between items-center gap-3 pt-2.5">
+                    <span className="text-slate-500">Code ownership</span>
+                    <span className="text-primary font-bold text-right">100% Full Rights</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </Container>
+      </section>
+
+      {/* ================= SERVICE 07: MOBILE APP DEVELOPMENT ================= */}
+      <section className="py-14 sm:py-20 md:py-24 bg-slate-50/60 relative" id="mobile-apps">
+        <Container>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+            {/* Scope side & UI Visual Widget (Left on desktop) */}
+            <div className="lg:col-span-5 order-2 lg:order-1 space-y-6">
+              {/* Platform Coverage Widget */}
+              <div className="p-5 sm:p-6 rounded-3xl bg-white border border-slate-200/90 shadow-md">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+                  <span className="font-mono text-xs font-bold text-violet-600 uppercase tracking-wider flex items-center gap-1.5">
+                    <Smartphone className="w-4 h-4" /> PLATFORM COVERAGE
+                  </span>
+                  <span className="text-[10px] font-mono font-bold text-emerald-600 bg-emerald-500/10 px-2 py-0.5 rounded">
+                    IOS + ANDROID
+                  </span>
+                </div>
+                <div className="space-y-3 font-mono text-xs">
+                  <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-between">
+                    <span className="text-slate-600">Native Android (Kotlin)</span>
+                    <span className="text-violet-600 font-bold">SUPPORTED</span>
+                  </div>
+                  <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-between">
+                    <span className="text-slate-600">Native iOS (Swift)</span>
+                    <span className="text-violet-600 font-bold">SUPPORTED</span>
+                  </div>
+                  <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-center justify-between">
+                    <span className="text-slate-600">Cross-Platform (Flutter / RN)</span>
+                    <span className="text-emerald-600 font-bold">ONE CODEBASE</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Scope Table */}
+              <div className="p-6 sm:p-8 rounded-3xl bg-white border border-slate-200/80 shadow-sm relative overflow-hidden">
+                <div className="flex flex-wrap items-center justify-between gap-2 pb-5 border-b border-slate-100 mb-6">
+                  <div className="flex items-center gap-2.5">
+                    <span className="w-2.5 h-2.5 rounded-full bg-violet-500 animate-pulse" />
+                    <h5 className="font-mono text-xs font-bold text-slate-800 uppercase tracking-widest">
+                      App Build Scope
+                    </h5>
+                  </div>
+                  <span className="font-mono text-[11px] font-bold text-violet-600 bg-violet-500/10 border border-violet-500/20 px-2.5 py-1 rounded-full">
+                    STORE READY
+                  </span>
+                </div>
+
+                <div className="flex flex-col gap-4 text-xs sm:text-sm font-mono">
+                  <div className="flex justify-between items-center gap-3 py-2.5 border-b border-dashed border-slate-200/80">
+                    <span className="text-slate-500">Platforms</span>
+                    <span className="text-primary font-bold text-right">Android + iOS</span>
+                  </div>
+                  <div className="flex justify-between items-center gap-3 py-2.5 border-b border-dashed border-slate-200/80">
+                    <span className="text-slate-500">Approach</span>
+                    <span className="text-[#3FC7B0] font-bold text-right">Native or Cross-Platform</span>
+                  </div>
+                  <div className="flex justify-between items-center gap-3 py-2.5 border-b border-dashed border-slate-200/80">
+                    <span className="text-slate-500">Backend</span>
+                    <span className="text-slate-800 font-semibold text-right">APIs & Web Portal</span>
+                  </div>
+                  <div className="flex justify-between items-center gap-3 pt-2.5">
+                    <span className="text-slate-500">Delivery</span>
+                    <span className="text-primary font-bold text-right">Play Store & App Store</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Text side (Right on desktop) */}
+            <div className="lg:col-span-7 order-1 lg:order-2">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-violet-500/10 text-violet-600 font-mono text-xs font-bold uppercase tracking-widest mb-4 border border-violet-500/20">
+                <Smartphone className="w-3.5 h-3.5" /> Service 07
+              </div>
+              <h3 className="text-2xl sm:text-3xl lg:text-4xl xl:text-[42px] font-saira font-bold text-slate-900 leading-tight tracking-tight mb-6">
+                Mobile App Development
+              </h3>
+              <p className="text-slate-600 leading-relaxed mb-4 text-base sm:text-lg">
+                Your customers live on their phones — your product should too. We design and build native Android and iOS apps as well as cross-platform Flutter and React Native apps that share one codebase without feeling generic, slow, or off-brand.
+              </p>
+              <p className="text-slate-600 leading-relaxed mb-6">
+                Every mobile build is paired with the backend it needs — APIs, authentication, push notifications, and an admin web portal — so your app ships store-ready with everything behind it handled by the same team that built your website.
+              </p>
+
+              {/* Callout card */}
+              <div className="p-6 rounded-2xl bg-white border border-slate-200/90 mb-8 border-l-4 border-l-violet-500">
+                <p className="text-sm font-semibold text-slate-800 leading-relaxed">
+                  This service fits you if:{" "}
+                  <span className="text-slate-600 font-normal">
+                    you need a mobile app for customers or internal teams, you want one product on both Android and iOS without paying for two separate builds, or your web platform needs a companion app your users can carry everywhere.
+                  </span>
+                </p>
+              </div>
+
+              <ul className="flex flex-col gap-3.5">
+                {[
+                  "Native Android & iOS or Flutter / React Native builds",
+                  "Custom app UI/UX designed for one-handed use",
+                  "APIs, authentication, push notifications & admin portal",
+                  "Play Store & App Store submission support",
+                ].map((li, i) => (
+                  <li key={i} className="flex items-start gap-3 text-sm font-semibold text-slate-800">
+                    <div className="w-5 h-5 rounded-full bg-violet-500/15 text-violet-600 flex items-center justify-center flex-shrink-0 mt-0.5">
                       <CheckCircle2 className="w-3.5 h-3.5" />
                     </div>
                     <span>{li}</span>

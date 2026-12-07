@@ -58,6 +58,16 @@ export default function Footer() {
                   Security &amp; Malware Removal
                 </a>
               </li>
+              <li>
+                <a href="#software-dev" className="hover:text-primary transition-colors duration-150">
+                  Software Development
+                </a>
+              </li>
+              <li>
+                <a href="#mobile-apps" className="hover:text-primary transition-colors duration-150">
+                  Mobile App Development
+                </a>
+              </li>
             </ul>
           </div>
 

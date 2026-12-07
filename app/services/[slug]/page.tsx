@@ -8,6 +8,8 @@ import {
   Megaphone,
   ShieldAlert,
   Wrench,
+  Terminal,
+  Smartphone,
   CheckCircle2,
   ArrowRight,
   Globe,
@@ -39,7 +41,7 @@ const serviceData: Record<
     bullets: string[];
     scopeTitle: string;
     scopeItems: { label: string; value: string; highlight?: boolean }[];
-    widgetType: "web-dev" | "seo" | "marketing" | "security" | "maintenance";
+    widgetType: "web-dev" | "seo" | "marketing" | "security" | "maintenance" | "software-dev" | "mobile-apps";
   }
 > = {
   "website-design-development-company": {
@@ -189,6 +191,34 @@ const serviceData: Record<
       { label: "Response time", value: "Priority support", highlight: true },
     ],
     widgetType: "maintenance",
+  },
+  "mobile-app-development": {
+    title: "Mobile App Development",
+    num: "SERVICE 07",
+    icon: <Smartphone className="w-8 h-8 text-violet-600" />,
+    badgeColor: "from-violet-500/20 via-purple-500/10 to-transparent text-violet-600 border-violet-500/30",
+    seoTitle: "Mobile App Development Services — Android, iOS & Cross-Platform | Believers Software",
+    seoDesc: "Native Android & iOS and cross-platform Flutter & React Native mobile app development with custom UI/UX, APIs, push notifications, and store submission by Believers Software.",
+    introParagraphs: [
+      "Your customers live on their phones — your product should too. We design and build native Android and iOS apps as well as cross-platform Flutter and React Native apps that share one codebase without feeling generic, slow, or off-brand.",
+      "Every mobile build is paired with the backend it needs — APIs, authentication, push notifications, and an admin web portal — so your app ships store-ready with everything behind it handled by the same team that built your website.",
+    ],
+    fitsYouIf:
+      "you need a mobile app for customers or internal teams, you want one product on both Android and iOS without paying for two separate builds, or your web platform needs a companion app your users can carry everywhere.",
+    bullets: [
+      "Native Android & iOS or Flutter / React Native builds",
+      "Custom app UI/UX designed for one-handed use",
+      "APIs, authentication, push notifications & admin portal",
+      "Play Store & App Store submission support",
+    ],
+    scopeTitle: "App Build Scope",
+    scopeItems: [
+      { label: "Platforms", value: "Android + iOS", highlight: true },
+      { label: "Approach", value: "Native or Cross-Platform" },
+      { label: "Backend", value: "APIs & Web Portal" },
+      { label: "Delivery", value: "Play Store & App Store", highlight: true },
+    ],
+    widgetType: "mobile-apps",
   },
 };
 

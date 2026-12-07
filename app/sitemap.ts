@@ -29,6 +29,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${SITE_URL}/projects`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
       url: `${SITE_URL}/blog`,
       lastModified,
       changeFrequency: "weekly",
@@ -58,6 +64,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "landing-page-design-services",
     "website-design-development-company",
     "software-development-company",
+    "mobile-app-development",
     "wordpress-security-malware-removal-service",
     "digital-marketing-services",
     "seo-services",

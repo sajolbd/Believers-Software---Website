@@ -9,9 +9,14 @@ import type { PortfolioProject } from "lib/portfolioData";
 
 interface ProjectCardProps {
   project: PortfolioProject;
+  /**
+   * "case-study" (default): shows both "Case Study" and "Live Link" actions.
+   * "project": shows only a single "Live Link" button.
+   */
+  variant?: "case-study" | "project";
 }
 
-export default function ProjectCard({ project }: ProjectCardProps) {
+export default function ProjectCard({ project, variant = "case-study" }: ProjectCardProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
   const [isHovered, setIsHovered] = useState(false);
   const [videoMounted, setVideoMounted] = useState(false);
@@ -142,29 +147,46 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           </div>
 
           {/* Card Footer Actions */}
-          <div className="flex items-center justify-between gap-2 pt-1">
-            <Link
-              href={`/portfolio/${project.slug}`}
-              tabIndex={-1}
-              className="inline-flex items-center gap-1.5 text-xs font-saira font-bold text-slate-900 hover:text-primary transition-colors"
-            >
-              <span>View Case Study</span>
-              <ArrowUpRight className="w-3.5 h-3.5 text-primary" />
-            </Link>
-
-            {project.liveUrl && (
-              <a
-                href={project.liveUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`Visit ${project.shortTitle} live website (opens in new tab)`}
-                className="inline-flex items-center gap-1 text-[11px] font-mono font-bold text-slate-600 hover:text-primary rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors"
+          {variant === "project" ? (
+            <div className="pt-1">
+              {project.liveUrl && (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Visit ${project.shortTitle} live website (opens in new tab)`}
+                  className="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-full bg-slate-900 hover:bg-primary text-white text-xs font-mono font-bold uppercase tracking-wider transition-colors shadow-sm"
+                >
+                  <span>Live Link</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              )}
+            </div>
+          ) : (
+            <div className="flex items-center justify-between gap-2 pt-1">
+              <Link
+                href={`/portfolio/${project.slug}`}
+                tabIndex={-1}
+                className="inline-flex items-center gap-1.5 text-xs font-saira font-bold text-slate-900 hover:text-primary transition-colors"
               >
-                <span>Live</span>
-                <ExternalLink className="w-3 h-3" />
-              </a>
-            )}
-          </div>
+                <span>Case Study</span>
+                <ArrowUpRight className="w-3.5 h-3.5 text-primary" />
+              </Link>
+
+              {project.liveUrl && (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Visit ${project.shortTitle} live website (opens in new tab)`}
+                  className="inline-flex items-center gap-1 text-[11px] font-mono font-bold text-slate-600 hover:text-primary rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors"
+                >
+                  <span>Live Link</span>
+                  <ExternalLink className="w-3 h-3" />
+                </a>
+              )}
+            </div>
+          )}
         </div>
       </div>
     </article>
