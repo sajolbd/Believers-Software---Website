@@ -968,6 +968,184 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       "Believers Software Portfolio",
     ],
   },
+  {
+    id: 6,
+    slug: "fashion-legacy",
+    title: "Fashion Legacy — Bilingual Fordeal-Style E-Commerce Platform",
+    shortTitle: "Fashion Legacy",
+    tagline:
+      "A bilingual English & Bangla, Fordeal-style multi-category e-commerce platform for outfits, footwear, luxury watches, and lifestyle goods with 100% Cash-on-Delivery commerce across Bangladesh.",
+    client: "Fashion Legacy",
+    location: "Uttara, Dhaka, Bangladesh",
+    year: "2026",
+    duration: "6 Weeks",
+    industry: "Fashion & Multi-Category E-Commerce",
+    category: "E-Commerce Development",
+    categorySlug: "E-Commerce",
+    featured: true,
+    liveUrl: "https://fashionlegacy.live/",
+    coverImage: "/images/portfolio/fashion-legacy/cover.webp",
+    mobileImage: "/images/portfolio/fashion-legacy/mobile.webp",
+    accentColor: "#D5A21B",
+    statLabel1: "Catalog",
+    statValue1: "11 Categories",
+    statLabel2: "Languages",
+    statValue2: "English + বাংলা",
+    desc: "Built a bilingual Fordeal-style e-commerce platform for Fashion Legacy with 11 shopping categories, variant-aware product pages, discount badges, tiered Dhaka delivery fees, phone-based order tracking, and 100% Cash-on-Delivery checkout.",
+    overview:
+      "Fashion Legacy is a Dhaka-based online destination for premium outfits, footwear, luxury watches, bags, electronics, and household lifestyle products. Believers Software designed and engineered a Fordeal-inspired Next.js storefront backed by a dedicated REST commerce API—pairing an app-like mobile experience (Home, Category, Flash Sale, Cart, Orders tab bar) with bilingual English/Bangla content, transparent BDT discount pricing, and a Cash-on-Delivery promise that Bangladeshi shoppers trust.",
+    challenge: {
+      title: "Delivering an App-Like Multi-Category Shopping Experience Optimized for COD Buyers",
+      description:
+        "Fashion Legacy competes with regional marketplaces on speed and trust. The storefront had to feel like a native shopping app, serve 11 very different product categories from one catalog system, and keep buyers confident enough to order high-ticket watches and electronics without any prepayment.",
+      painPoints: [
+        "Needed one product engine flexible enough for fashion sizes, watch styles, and general merchandise across 11 categories",
+        "Buyers arriving from social campaigns on phones expect an app-like bottom-tab experience, quick-add cards, and zero learning curve",
+        "Cash-on-Delivery conversions require visible trust signals—genuine-product guarantees, transparent delivery fees, and easy order status checks",
+        "Bilingual households switch between English and Bangla, so category and product content had to serve both without separate sites",
+      ],
+    },
+    solution: {
+      title: "A Polished Bilingual Storefront Backed by a Dedicated Commerce API",
+      description:
+        "We engineered a crisp royal-gold storefront with a sticky category rail, quick-add product cards with live view counters, a variant-aware product page, tiered Dhaka delivery pricing, and a phone-based My Orders tracker—over a separated Next.js frontend and REST backend.",
+      highlights: [
+        "Sticky 11-category navigation rail (Hot Sale, Women, Shoes, Kids & Toys, Watches & Accessories, Home, Bags, Electronics, Men, Stationery, Automotive) with instant category switching",
+        "Fordeal-style product cards pairing discount strike-through pricing in BDT, 'JUST IN' and '-% OFF' badges, quick-add buttons, and live view counts",
+        "Variant-aware product detail page with thumbnail gallery, style & size selectors, quantity stepper, 'What's My Size?' helper, ratings, and sold-count proof",
+        "Bilingual English/বাংলা switcher, BDT currency selector, tiered flat delivery engine (৳80 inside Dhaka 1-2 days, ৳120 outside 3-5 days), and 100% COD checkout",
+      ],
+    },
+    keyFeatures: [
+      {
+        title: "Fordeal-Style Category Rail",
+        description:
+          "Hot Sale to Automotive—an 11-category sticky navigation system with flash-sale entry and instant filtering across the catalog.",
+      },
+      {
+        title: "Quick-Add Product Cards",
+        description:
+          "One-tap add-to-cart cards with discount badges, live view counters, and BDT strike-through pricing built for social-ad impulse buyers.",
+      },
+      {
+        title: "Variant-Aware Product Pages",
+        description:
+          "Thumbnail gallery, style and size variants, quantity stepper, size guide, ratings, SKU, and sold-count social proof on every product.",
+      },
+      {
+        title: "Bilingual EN + বাংলা Experience",
+        description:
+          "Native language switcher with Bangla category names and currency handling, serving both English-first and Bangla-first shoppers.",
+      },
+      {
+        title: "Phone-Based My Orders Tracking",
+        description:
+          "Account-free order lookup with live status refresh—COD buyers confirm progress without remembering a dashboard login.",
+      },
+      {
+        title: "Tiered COD Delivery Engine",
+        description:
+          "Configurable shipping API with ৳80 inside-Dhaka (1-2 days) and ৳120 outside-Dhaka (3-5 days) fees plus a WhatsApp support channel.",
+      },
+    ],
+    metrics: [
+      {
+        value: "11",
+        label: "Shopping Categories",
+        detail: "From Hot Sale & fashion to electronics & automotive",
+      },
+      {
+        value: "EN + BN",
+        label: "Bilingual Storefront",
+        detail: "Full English & Bangla catalog experience",
+      },
+      {
+        value: "৳80/৳120",
+        label: "Tiered Delivery Fees",
+        detail: "Dhaka 1-2 days & nationwide 3-5 days pricing",
+      },
+      {
+        value: "100%",
+        label: "Cash on Delivery",
+        detail: "Zero-prepayment checkout with genuine-guarantee trust bar",
+      },
+    ],
+    gallery: [
+      {
+        src: "/images/portfolio/fashion-legacy/cover.webp",
+        caption:
+          "Storefront with royal-gold brand identity, 11-category navigation rail & Hot Sale product grid",
+        tag: "Storefront Hero",
+      },
+      {
+        src: "/images/portfolio/fashion-legacy/screen-1.webp",
+        caption:
+          "Product detail page with thumbnail gallery, style & size variants, ratings, and BDT strike-through pricing",
+        tag: "Product Page",
+      },
+      {
+        src: "/images/portfolio/fashion-legacy/screen-2.webp",
+        caption:
+          "Account-free My Orders hub with live Refresh Status for Cash-on-Delivery buyers",
+        tag: "Order Tracking",
+      },
+      {
+        src: "/images/portfolio/fashion-legacy/mobile.webp",
+        caption:
+          "App-like mobile experience with quick-add cards and Home / Category / Flash Sale / Cart / Orders tab bar",
+        tag: "Mobile Commerce",
+      },
+    ],
+    techStack: [
+      { name: "Next.js & React", role: "SSR Storefront & Routing" },
+      { name: "React & TypeScript", role: "Cart, Variant & Checkout State" },
+      { name: "Tailwind CSS", role: "Royal-Gold Responsive Design System" },
+      { name: "REST Commerce API", role: "Products, Categories & Orders Backend" },
+      { name: "Bilingual i18n UX", role: "English + Bangla Content Switching" },
+      { name: "WhatsApp Support", role: "Direct Chat-to-Order Assistance" },
+    ],
+    deliverables: [
+      "Fordeal-Style Storefront UI/UX Design",
+      "Bilingual English & Bangla Catalog Experience",
+      "Variant-Aware Product Detail & Quick-Add Flows",
+      "Dedicated REST Commerce Backend Integration",
+      "Phone-Based Order Tracking & COD Checkout",
+      "App-Like Mobile Optimization & Launch Support",
+    ],
+    processSteps: [
+      {
+        phase: "01",
+        title: "Catalog & Category Architecture",
+        summary:
+          "Mapped 11 product categories, variant models (style/size), and bilingual naming into a single commerce data model.",
+      },
+      {
+        phase: "02",
+        title: "Fordeal-Inspired Brand & UI Design",
+        summary:
+          "Crafted a royal-gold, crimson-crest visual identity with app-like navigation tuned for Bangladeshi mobile shoppers.",
+      },
+      {
+        phase: "03",
+        title: "Storefront & API Engineering",
+        summary:
+          "Built the Next.js storefront, quick-add cards, variant product pages, and integrated the products, shipping & orders APIs.",
+      },
+      {
+        phase: "04",
+        title: "COD Flow QA & Launch",
+        summary:
+          "Verified tiered delivery pricing, order tracking, bilingual switching, and mobile performance before go-live.",
+      },
+    ],
+    keywords: [
+      "Fashion Legacy Bangladesh",
+      "Fordeal Style E-Commerce",
+      "Bangladesh COD E-Commerce Website",
+      "Bilingual Online Store Development",
+      "Believers Software Portfolio",
+    ],
+  },
 ];
 
 export function getAllProjects(): PortfolioProject[] {
