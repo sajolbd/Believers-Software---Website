@@ -206,7 +206,7 @@ const detailedServiceSections = [
       "Contact and quote paths that make enquiring easy",
     ],
     bestFor: ["Service companies", "Professional firms", "B2B businesses"],
-    image: "/images/services/custom-website-design-agency/design-business-website.webp",
+    image: "/images/services/custom-website-design/design-business-website.webp",
     imageAlt: "Custom business website design for lead generation",
   },
   {
@@ -227,7 +227,7 @@ const detailedServiceSections = [
       "Brands going direct to consumer",
       "Product catalogs",
     ],
-    image: "/images/services/custom-website-design-agency/design-ecommerce.webp",
+    image: "/images/services/custom-website-design/design-ecommerce.webp",
     imageAlt: "Custom e-commerce website design",
   },
   {
@@ -244,7 +244,7 @@ const detailedServiceSections = [
       "Forms and tracking set up to measure results",
     ],
     bestFor: ["Ad campaigns", "Product launches", "Lead generation"],
-    image: "/images/services/custom-website-design-agency/design-landing-page.webp",
+    image: "/images/services/custom-website-design/design-landing-page.webp",
     imageAlt: "Landing page design for conversion",
   },
   {
@@ -261,7 +261,7 @@ const detailedServiceSections = [
       "Content migration with improvements, not copy-paste",
     ],
     bestFor: ["Outdated sites", "Low-converting sites", "Rebrands"],
-    image: "/images/services/custom-website-design-agency/design-redesign.webp",
+    image: "/images/services/custom-website-design/design-redesign.webp",
     imageAlt: "Website redesign that protects SEO rankings",
   },
   {
@@ -278,7 +278,7 @@ const detailedServiceSections = [
       "Usability review before development begins",
     ],
     bestFor: ["Web apps", "Dashboards", "Complex websites"],
-    image: "/images/services/custom-website-design-agency/design-ui-ux.webp",
+    image: "/images/services/custom-website-design/design-ui-ux.webp",
     imageAlt: "UI/UX design for websites and web apps",
   },
   {
@@ -295,7 +295,7 @@ const detailedServiceSections = [
       "Easier updates as your site grows",
     ],
     bestFor: ["Growing sites", "Teams", "Multi-page websites"],
-    image: "/images/services/custom-website-design-agency/design-system.webp",
+    image: "/images/services/custom-website-design/design-system.webp",
     imageAlt: "Brand-led website design system",
   },
   {
@@ -312,7 +312,7 @@ const detailedServiceSections = [
       "Accessible text sizes and contrast",
     ],
     bestFor: ["Local businesses", "Stores", "Content sites"],
-    image: "/images/services/custom-website-design-agency/design-mobile.webp",
+    image: "/images/services/custom-website-design/design-mobile.webp",
     imageAlt: "Responsive mobile-first website design",
   },
   {
@@ -333,7 +333,7 @@ const detailedServiceSections = [
       "Performance-focused sites",
       "Brands with strict guidelines",
     ],
-    image: "/images/services/custom-website-design-agency/design-to-development.webp",
+    image: "/images/services/custom-website-design/design-to-development.webp",
     imageAlt: "Design to development website build",
   },
 ];
@@ -417,19 +417,19 @@ const caseStudies = [
   {
     title: "Local service website",
     desc: "Restructured and redesigned, moving from page three to page one with +140% organic traffic in 6 months.",
-    image: "/images/services/custom-website-design-agency/design-case-1.webp",
+    image: "/images/services/custom-website-design/design-case-1.webp",
     imageAlt: "Custom website design project for a service business",
   },
   {
     title: "E-commerce store",
     desc: "Redesigned on a lean theme. Pages are 62% faster.",
-    image: "/images/services/custom-website-design-agency/design-case-2.webp",
+    image: "/images/services/custom-website-design/design-case-2.webp",
     imageAlt: "Custom e-commerce website design project",
   },
   {
     title: "SaaS platform",
     desc: "Rebuilt in Next.js. Load time now under 1.5 seconds.",
-    image: "/images/services/custom-website-design-agency/design-case-3.webp",
+    image: "/images/services/custom-website-design/design-case-3.webp",
     imageAlt: "Custom SaaS website design project",
   },
 ];
@@ -649,7 +649,7 @@ export default function CustomWebsiteDesignServicePage() {
               <figure className="relative rounded-3xl overflow-hidden border border-white/15 bg-slate-900/60 shadow-2xl shadow-black/40 p-2">
                 <div className="rounded-2xl overflow-hidden bg-slate-950">
                   <Image
-                    src="/images/services/custom-website-design-agency/hero-custom-website-design.webp"
+                    src="/images/services/custom-website-design/hero-custom-website-design.webp"
                     width={840}
                     height={640}
                     alt="Custom website design agency team designing a website"
@@ -960,7 +960,7 @@ export default function CustomWebsiteDesignServicePage() {
               <figure className="rounded-3xl overflow-hidden border border-slate-200/90 bg-white shadow-xl shadow-slate-200/50 p-2">
                 <div className="rounded-2xl overflow-hidden">
                   <Image
-                    src="/images/services/custom-website-design-agency/custom-design-agency-overview.webp"
+                    src="/images/services/custom-website-design/custom-design-agency-overview.webp"
                     width={600}
                     height={480}
                     alt="Custom website design agency team presenting a website design"

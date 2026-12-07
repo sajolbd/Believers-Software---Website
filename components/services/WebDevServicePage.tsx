@@ -646,7 +646,7 @@ export default function WebDevServicePage() {
               <figure className="rounded-3xl overflow-hidden border border-slate-200/90 bg-white shadow-xl shadow-slate-200/50 p-2">
                 <div className="rounded-2xl overflow-hidden">
                   <Image
-                    src="/images/services/custom-website-design-agency.webp"
+                    src="/images/services/custom-website-design.webp"
                     width={720}
                     height={560}
                     alt="Custom website design wireframes and UI layout"

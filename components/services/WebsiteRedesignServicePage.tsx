@@ -212,7 +212,7 @@ const detailedServiceSections = [
       "Existing content and URLs kept in place",
     ],
     bestFor: ["Sites that still perform", "Tight budgets", "Fast turnarounds"],
-    image: "/images/services/website-redesign-services/redesign-refresh.webp",
+    image: "/images/services/website-redesign/redesign-refresh.webp",
     imageAlt: "Website visual design refresh",
   },
   {
@@ -229,7 +229,7 @@ const detailedServiceSections = [
       "Easy-to-use editing for your team",
     ],
     bestFor: ["Outgrown sites", "Slow or fragile builds", "Major rebrands"],
-    image: "/images/services/website-redesign-services/redesign-full.webp",
+    image: "/images/services/website-redesign/redesign-full.webp",
     imageAlt: "Full website redesign and rebuild",
   },
   {
@@ -250,7 +250,7 @@ const detailedServiceSections = [
       "Lead generation",
       "Service businesses",
     ],
-    image: "/images/services/website-redesign-services/redesign-ux-conversion.webp",
+    image: "/images/services/website-redesign/redesign-ux-conversion.webp",
     imageAlt: "UX and conversion-focused website redesign",
   },
   {
@@ -267,7 +267,7 @@ const detailedServiceSections = [
       "Click-to-call and WhatsApp buttons",
     ],
     bestFor: ["Local businesses", "Stores", "Content sites"],
-    image: "/images/services/website-redesign-services/redesign-mobile.webp",
+    image: "/images/services/website-redesign/redesign-mobile.webp",
     imageAlt: "Mobile-first website redesign",
   },
   {
@@ -284,7 +284,7 @@ const detailedServiceSections = [
       "Core Web Vitals checked before launch, with a 95+ target",
     ],
     bestFor: ["Slow sites", "Image-heavy sites", "SEO-driven sites"],
-    image: "/images/services/website-redesign-services/redesign-speed.webp",
+    image: "/images/services/website-redesign/redesign-speed.webp",
     imageAlt: "Speed-focused website redesign with strong Core Web Vitals",
   },
   {
@@ -305,7 +305,7 @@ const detailedServiceSections = [
       "Growing retailers",
       "Brands with high cart abandonment",
     ],
-    image: "/images/services/website-redesign-services/redesign-ecommerce.webp",
+    image: "/images/services/website-redesign/redesign-ecommerce.webp",
     imageAlt: "Ecommerce website redesign",
   },
   {
@@ -326,7 +326,7 @@ const detailedServiceSections = [
       "Mergers",
       "Repositioned businesses",
     ],
-    image: "/images/services/website-redesign-services/redesign-rebrand.webp",
+    image: "/images/services/website-redesign/redesign-rebrand.webp",
     imageAlt: "Rebrand website redesign",
   },
   {
@@ -347,7 +347,7 @@ const detailedServiceSections = [
       "Sites with strong rankings",
       "Long-standing domains",
     ],
-    image: "/images/services/website-redesign-services/redesign-seo-migration.webp",
+    image: "/images/services/website-redesign/redesign-seo-migration.webp",
     imageAlt: "SEO-safe website redesign and migration",
   },
 ];
@@ -468,19 +468,19 @@ const caseStudies = [
   {
     title: "Local service business",
     desc: "Restructured and redesigned site moved from page three to page one.",
-    image: "/images/services/website-redesign-services/redesign-case-1.webp",
+    image: "/images/services/website-redesign/redesign-case-1.webp",
     imageAlt: "Website redesign before and after for a service business",
   },
   {
     title: "E-commerce store",
     desc: "Plugin-heavy store redesigned on a lean build. Pages are 62% faster.",
-    image: "/images/services/website-redesign-services/redesign-case-2.webp",
+    image: "/images/services/website-redesign/redesign-case-2.webp",
     imageAlt: "Ecommerce website redesign before and after",
   },
   {
     title: "SaaS platform",
     desc: "Rebuilt in Next.js. Load time now under 1.5 seconds.",
-    image: "/images/services/website-redesign-services/redesign-case-3.webp",
+    image: "/images/services/website-redesign/redesign-case-3.webp",
     imageAlt: "SaaS website redesign before and after",
   },
 ];
@@ -709,7 +709,7 @@ export default function WebsiteRedesignServicePage() {
               <figure className="relative rounded-3xl overflow-hidden border border-white/15 bg-slate-900/60 shadow-2xl shadow-black/40 p-2">
                 <div className="rounded-2xl overflow-hidden bg-slate-950">
                   <Image
-                    src="/images/services/website-redesign-services/hero-website-redesign.webp"
+                    src="/images/services/website-redesign/hero-website-redesign.webp"
                     width={840}
                     height={640}
                     alt="Website redesign company showing a website before and after redesign"
@@ -1019,7 +1019,7 @@ export default function WebsiteRedesignServicePage() {
               <figure className="rounded-3xl overflow-hidden border border-slate-200/80 bg-white p-2 shadow-xl shadow-slate-200/50">
                 <div className="rounded-2xl overflow-hidden">
                   <Image
-                    src="/images/services/website-redesign-services/website-redesign-overview.webp"
+                    src="/images/services/website-redesign/website-redesign-overview.webp"
                     width={600}
                     height={480}
                     alt="Website redesign company comparing old and new website designs"

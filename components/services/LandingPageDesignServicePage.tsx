@@ -222,7 +222,7 @@ const detailedServiceSections = [
       "Click-to-call and WhatsApp options for mobile visitors",
     ],
     bestFor: ["Service businesses", "B2B companies", "Consultants and clinics"],
-    image: "/images/services/landing-page-design-services/landing-lead-generation.webp",
+    image: "/images/services/landing-page-design/landing-lead-generation.webp",
     imageAlt: "Lead generation landing page design",
   },
   {
@@ -239,7 +239,7 @@ const detailedServiceSections = [
       "Strong, repeated calls to action",
     ],
     bestFor: ["Product launches", "Promotions", "Direct-response offers"],
-    image: "/images/services/landing-page-design-services/landing-sales-product.webp",
+    image: "/images/services/landing-page-design/landing-sales-product.webp",
     imageAlt: "Sales and product landing page design",
   },
   {
@@ -256,7 +256,7 @@ const detailedServiceSections = [
       "Tracking set up for Google Ads and social platforms",
     ],
     bestFor: ["Google Ads", "Meta and social ads", "Seasonal campaigns"],
-    image: "/images/services/landing-page-design-services/landing-ad-campaign.webp",
+    image: "/images/services/landing-page-design/landing-ad-campaign.webp",
     imageAlt: "Landing page design for Google and social ad campaigns",
   },
   {
@@ -273,7 +273,7 @@ const detailedServiceSections = [
       "Demo, trial and download flows",
     ],
     bestFor: ["SaaS products", "Mobile apps", "New software launches"],
-    image: "/images/services/landing-page-design-services/landing-saas-app.webp",
+    image: "/images/services/landing-page-design/landing-saas-app.webp",
     imageAlt: "SaaS and app landing page design",
   },
   {
@@ -290,7 +290,7 @@ const detailedServiceSections = [
       "Confirmation and reminder flow setup",
     ],
     bestFor: ["Webinars", "Workshops", "Conferences"],
-    image: "/images/services/landing-page-design-services/landing-event-webinar.webp",
+    image: "/images/services/landing-page-design/landing-event-webinar.webp",
     imageAlt: "Event and webinar landing page design",
   },
   {
@@ -311,7 +311,7 @@ const detailedServiceSections = [
       "High bounce rates",
       "Pages with expensive ads",
     ],
-    image: "/images/services/landing-page-design-services/landing-redesign.webp",
+    image: "/images/services/landing-page-design/landing-redesign.webp",
     imageAlt: "Landing page redesign for higher conversions",
   },
   {
@@ -332,7 +332,7 @@ const detailedServiceSections = [
       "Teams spending on ads",
       "Performance-focused marketers",
     ],
-    image: "/images/services/landing-page-design-services/landing-ab-testing.webp",
+    image: "/images/services/landing-page-design/landing-ab-testing.webp",
     imageAlt: "A/B testing and landing page conversion optimization",
   },
   {
@@ -349,7 +349,7 @@ const detailedServiceSections = [
       "Simple dashboards showing leads and cost per lead",
     ],
     bestFor: ["Pages needing copy", "Teams without analytics", "Campaign reporting"],
-    image: "/images/services/landing-page-design-services/landing-copy-tracking.webp",
+    image: "/images/services/landing-page-design/landing-copy-tracking.webp",
     imageAlt: "Landing page copywriting and conversion tracking",
   },
 ];
@@ -470,19 +470,19 @@ const caseStudies = [
   {
     title: "Service business",
     desc: "Focused enquiry page with a short form and clear proof, built for local ad traffic.",
-    image: "/images/services/landing-page-design-services/landing-case-1.webp",
+    image: "/images/services/landing-page-design/landing-case-1.webp",
     imageAlt: "Lead generation landing page design project",
   },
   {
     title: "E-commerce campaign",
     desc: "Lean campaign page that loads fast and keeps the buyer focused on one offer.",
-    image: "/images/services/landing-page-design-services/landing-case-2.webp",
+    image: "/images/services/landing-page-design/landing-case-2.webp",
     imageAlt: "Product landing page design project",
   },
   {
     title: "SaaS launch",
     desc: "Product page rebuilt in Next.js. Load time now under 1.5 seconds.",
-    image: "/images/services/landing-page-design-services/landing-case-3.webp",
+    image: "/images/services/landing-page-design/landing-case-3.webp",
     imageAlt: "SaaS landing page design project",
   },
 ];
@@ -714,7 +714,7 @@ export default function LandingPageDesignServicePage() {
               <figure className="relative rounded-3xl overflow-hidden border border-white/15 bg-slate-900/60 shadow-2xl shadow-black/40 p-2">
                 <div className="rounded-2xl overflow-hidden bg-slate-950">
                   <Image
-                    src="/images/services/landing-page-design-services/hero-landing-page-design.webp"
+                    src="/images/services/landing-page-design/hero-landing-page-design.webp"
                     width={840}
                     height={640}
                     alt="Landing page design company designing a high-converting landing page"
@@ -1046,7 +1046,7 @@ export default function LandingPageDesignServicePage() {
               <figure className="rounded-3xl overflow-hidden border border-slate-200/80 bg-white p-2 shadow-xl shadow-slate-200/50">
                 <div className="rounded-2xl overflow-hidden">
                   <Image
-                    src="/images/services/landing-page-design-services/landing-page-overview.webp"
+                    src="/images/services/landing-page-design/landing-page-overview.webp"
                     width={600}
                     height={480}
                     alt="Landing page design company reviewing a landing page layout"

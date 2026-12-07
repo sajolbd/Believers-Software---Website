@@ -218,7 +218,7 @@ const detailedServiceSections = [
     ],
     bestFor: ["Operations teams", "Service businesses", "Growing companies"],
     image:
-      "/images/services/custom-web-development-services/custom-web-application.webp",
+      "/images/services/custom-web-development/custom-web-application.webp",
     imageAlt: "Custom web application development",
   },
   {
@@ -240,7 +240,7 @@ const detailedServiceSections = [
       "Logistics and services",
     ],
     image:
-      "/images/services/custom-web-development-services/custom-portal-dashboard.webp",
+      "/images/services/custom-web-development/custom-portal-dashboard.webp",
     imageAlt: "Custom portal and dashboard development",
   },
   {
@@ -257,7 +257,7 @@ const detailedServiceSections = [
       "Architecture ready to handle growing load",
     ],
     bestFor: ["Startups", "New products", "Founders validating ideas"],
-    image: "/images/services/custom-web-development-services/custom-saas-platform.webp",
+    image: "/images/services/custom-web-development/custom-saas-platform.webp",
     imageAlt: "SaaS platform development",
   },
   {
@@ -275,7 +275,7 @@ const detailedServiceSections = [
     ],
     bestFor: ["Unique catalogs", "High-traffic stores", "B2B and wholesale"],
     image:
-      "/images/services/custom-web-development-services/custom-ecommerce-platform.webp",
+      "/images/services/custom-web-development/custom-ecommerce-platform.webp",
     imageAlt: "Custom ecommerce platform development",
   },
   {
@@ -293,7 +293,7 @@ const detailedServiceSections = [
     ],
     bestFor: ["Multi-tool teams", "Online businesses", "Product companies"],
     image:
-      "/images/services/custom-web-development-services/custom-api-integration.webp",
+      "/images/services/custom-web-development/custom-api-integration.webp",
     imageAlt: "API development and system integration",
   },
   {
@@ -314,7 +314,7 @@ const detailedServiceSections = [
       "Customer apps",
       "Content and service platforms",
     ],
-    image: "/images/services/custom-web-development-services/custom-pwa.webp",
+    image: "/images/services/custom-web-development/custom-pwa.webp",
     imageAlt: "Progressive web app development",
   },
   {
@@ -335,7 +335,7 @@ const detailedServiceSections = [
       "Unsupported platforms",
       "Outgrown websites",
     ],
-    image: "/images/services/custom-web-development-services/custom-rebuild.webp",
+    image: "/images/services/custom-web-development/custom-rebuild.webp",
     imageAlt: "Website rebuild and modernization",
   },
   {
@@ -352,7 +352,7 @@ const detailedServiceSections = [
       "New features delivered in short releases",
     ],
     bestFor: ["Live products", "Inherited code", "Growing user bases"],
-    image: "/images/services/custom-web-development-services/custom-support.webp",
+    image: "/images/services/custom-web-development/custom-support.webp",
     imageAlt: "Custom web application maintenance and support",
   },
 ];
@@ -483,19 +483,19 @@ const caseStudies = [
   {
     title: "SaaS dashboard",
     desc: "Slow legacy app rebuilt in React and Next.js. Load time now under 1.5 seconds.",
-    image: "/images/services/custom-web-development-services/custom-case-1.webp",
+    image: "/images/services/custom-web-development/custom-case-1.webp",
     imageAlt: "Custom web application development project",
   },
   {
     title: "Commerce platform",
     desc: "Plugin-heavy store rebuilt on a lean architecture. Pages are 62% faster.",
-    image: "/images/services/custom-web-development-services/custom-case-2.webp",
+    image: "/images/services/custom-web-development/custom-case-2.webp",
     imageAlt: "Custom portal development project",
   },
   {
     title: "Business portal",
     desc: "Manual spreadsheet process replaced with a secure web portal.",
-    image: "/images/services/custom-web-development-services/custom-case-3.webp",
+    image: "/images/services/custom-web-development/custom-case-3.webp",
     imageAlt: "Custom SaaS platform development project",
   },
 ];
@@ -716,7 +716,7 @@ export default function CustomWebDevelopmentServicePage() {
               <figure className="relative rounded-3xl overflow-hidden border border-white/15 bg-slate-900/60 shadow-2xl shadow-black/40 p-2">
                 <div className="rounded-2xl overflow-hidden bg-slate-950">
                   <Image
-                    src="/images/services/custom-web-development-services/hero-custom-web-development.webp"
+                    src="/images/services/custom-web-development/hero-custom-web-development.webp"
                     width={840}
                     height={640}
                     alt="Custom web development company team building a web application"
@@ -1026,7 +1026,7 @@ export default function CustomWebDevelopmentServicePage() {
               <figure className="rounded-3xl overflow-hidden border border-slate-200/80 bg-white p-2 shadow-xl shadow-slate-200/50">
                 <div className="rounded-2xl overflow-hidden">
                   <Image
-                    src="/images/services/custom-web-development-services/custom-web-development-overview.webp"
+                    src="/images/services/custom-web-development/custom-web-development-overview.webp"
                     width={600}
                     height={480}
                     alt="Custom web development company team writing code for a web application"

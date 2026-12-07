@@ -253,7 +253,7 @@ const detailedServiceSections = [
       "Marketing-led sites",
     ],
     image:
-      "/images/services/wordpress-website-design-company/wordpress-custom-theme.webp",
+      "/images/services/wordpress-website-development/wordpress-custom-theme.webp",
     imageAlt: "Custom WordPress theme design",
   },
   {
@@ -271,7 +271,7 @@ const detailedServiceSections = [
     ],
     bestFor: ["Service companies", "Professional firms", "Local businesses"],
     image:
-      "/images/services/wordpress-website-design-company/wordpress-business-website.webp",
+      "/images/services/wordpress-website-development/wordpress-business-website.webp",
     imageAlt: "WordPress business website design",
   },
   {
@@ -289,7 +289,7 @@ const detailedServiceSections = [
     ],
     bestFor: ["Online retailers", "Brands selling direct", "Product catalogs"],
     image:
-      "/images/services/wordpress-website-design-company/wordpress-woocommerce-design.webp",
+      "/images/services/wordpress-website-development/wordpress-woocommerce-design.webp",
     imageAlt: "WooCommerce store design",
   },
   {
@@ -307,7 +307,7 @@ const detailedServiceSections = [
     ],
     bestFor: ["Ad campaigns", "Product launches", "Lead generation"],
     image:
-      "/images/services/wordpress-website-design-company/wordpress-landing-page.webp",
+      "/images/services/wordpress-website-development/wordpress-landing-page.webp",
     imageAlt: "WordPress landing page design",
   },
   {
@@ -329,7 +329,7 @@ const detailedServiceSections = [
       "Rebranding businesses",
     ],
     image:
-      "/images/services/wordpress-website-design-company/wordpress-redesign.webp",
+      "/images/services/wordpress-website-development/wordpress-redesign.webp",
     imageAlt: "WordPress website redesign that protects SEO",
   },
   {
@@ -351,7 +351,7 @@ const detailedServiceSections = [
       "Businesses wanting more control",
     ],
     image:
-      "/images/services/wordpress-website-design-company/wordpress-migration.webp",
+      "/images/services/wordpress-website-development/wordpress-migration.webp",
     imageAlt: "Website migration to WordPress",
   },
   {
@@ -369,7 +369,7 @@ const detailedServiceSections = [
     ],
     bestFor: ["Image-heavy sites", "Stores and blogs", "SEO-focused sites"],
     image:
-      "/images/services/wordpress-website-design-company/wordpress-speed.webp",
+      "/images/services/wordpress-website-development/wordpress-speed.webp",
     imageAlt: "Fast WordPress website design with strong Core Web Vitals",
   },
   {
@@ -387,7 +387,7 @@ const detailedServiceSections = [
     ],
     bestFor: ["Teams without developers", "Busy owners", "Content-led sites"],
     image:
-      "/images/services/wordpress-website-design-company/wordpress-support.webp",
+      "/images/services/wordpress-website-development/wordpress-support.webp",
     imageAlt: "WordPress editor training and ongoing support",
   },
 ];
@@ -495,21 +495,21 @@ const caseStudies = [
     title: "Plugin-heavy store",
     desc: "Redesigned on a lean WordPress theme. Pages are 62% faster.",
     image:
-      "/images/services/wordpress-website-design-company/wordpress-case-1.webp",
+      "/images/services/wordpress-website-development/wordpress-case-1.webp",
     imageAlt: "WordPress business website design project",
   },
   {
     title: "Local service business",
     desc: "Restructured WordPress site moved from page three to page one.",
     image:
-      "/images/services/wordpress-website-design-company/wordpress-case-2.webp",
+      "/images/services/wordpress-website-development/wordpress-case-2.webp",
     imageAlt: "WooCommerce store design project",
   },
   {
     title: "Maintained sites",
     desc: "99.9% uptime across sites on our maintenance plans.",
     image:
-      "/images/services/wordpress-website-design-company/wordpress-case-3.webp",
+      "/images/services/wordpress-website-development/wordpress-case-3.webp",
     imageAlt: "WordPress redesign project",
   },
 ];
@@ -739,7 +739,7 @@ export default function WordPressWebsiteDevelopmentServicePage() {
               <figure className="relative rounded-3xl overflow-hidden border border-white/15 bg-slate-900/60 shadow-2xl shadow-black/40 p-2">
                 <div className="rounded-2xl overflow-hidden bg-slate-950">
                   <Image
-                    src="/images/services/wordpress-website-design-company/hero-wordpress-website-design.webp"
+                    src="/images/services/wordpress-website-development/hero-wordpress-website-design.webp"
                     width={840}
                     height={640}
                     alt="WordPress website design company team designing a WordPress website"
@@ -1049,7 +1049,7 @@ export default function WordPressWebsiteDevelopmentServicePage() {
               <figure className="rounded-3xl overflow-hidden border border-slate-200/80 bg-white p-2 shadow-xl shadow-slate-200/50">
                 <div className="rounded-2xl overflow-hidden">
                   <Image
-                    src="/images/services/wordpress-website-design-company/wordpress-design-overview.webp"
+                    src="/images/services/wordpress-website-development/wordpress-design-overview.webp"
                     width={600}
                     height={480}
                     alt="WordPress website design company team reviewing a WordPress website design"

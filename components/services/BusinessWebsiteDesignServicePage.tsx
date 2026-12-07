@@ -202,7 +202,7 @@ const detailedServiceSections = [
       "Click-to-call, WhatsApp and enquiry buttons throughout",
     ],
     bestFor: ["Local shops", "Independent professionals", "New businesses"],
-    image: "/images/services/business-website-design-services/business-small.webp",
+    image: "/images/services/business-website-design/business-small.webp",
     imageAlt: "Small business website design services",
   },
   {
@@ -223,7 +223,7 @@ const detailedServiceSections = [
       "B2B firms",
       "Multi-department organizations",
     ],
-    image: "/images/services/business-website-design-services/business-corporate.webp",
+    image: "/images/services/business-website-design/business-corporate.webp",
     imageAlt: "Corporate business website design",
   },
   {
@@ -244,7 +244,7 @@ const detailedServiceSections = [
       "Agencies",
       "Cleaning, repair and logistics",
     ],
-    image: "/images/services/business-website-design-services/business-service.webp",
+    image: "/images/services/business-website-design/business-service.webp",
     imageAlt: "Service business website design that generates leads",
   },
   {
@@ -265,7 +265,7 @@ const detailedServiceSections = [
       "Legal and accounting firms",
       "Clinics and practices",
     ],
-    image: "/images/services/business-website-design-services/business-professional.webp",
+    image: "/images/services/business-website-design/business-professional.webp",
     imageAlt: "Professional firm website design",
   },
   {
@@ -286,7 +286,7 @@ const detailedServiceSections = [
       "SaaS products",
       "New product launches",
     ],
-    image: "/images/services/business-website-design-services/business-startup.webp",
+    image: "/images/services/business-website-design/business-startup.webp",
     imageAlt: "Startup website design",
   },
   {
@@ -303,7 +303,7 @@ const detailedServiceSections = [
       "Content improved and migrated, not just copied",
     ],
     bestFor: ["Dated websites", "Slow sites", "Rebranding businesses"],
-    image: "/images/services/business-website-design-services/business-redesign.webp",
+    image: "/images/services/business-website-design/business-redesign.webp",
     imageAlt: "Business website redesign that protects SEO",
   },
   {
@@ -320,7 +320,7 @@ const detailedServiceSections = [
       "Variations ready for testing",
     ],
     bestFor: ["Google and social ads", "Promotions", "Lead generation"],
-    image: "/images/services/business-website-design-services/business-landing.webp",
+    image: "/images/services/business-website-design/business-landing.webp",
     imageAlt: "Business landing page design",
   },
   {
@@ -341,7 +341,7 @@ const detailedServiceSections = [
       "Teams without developers",
       "Growing businesses",
     ],
-    image: "/images/services/business-website-design-services/business-support.webp",
+    image: "/images/services/business-website-design/business-support.webp",
     imageAlt: "Business website care and support",
   },
 ];
@@ -466,19 +466,19 @@ const caseStudies = [
   {
     title: "Local service business",
     desc: "Restructured site moved from page three to page one, with +140% organic traffic in 6 months.",
-    image: "/images/services/business-website-design-services/business-case-1.webp",
+    image: "/images/services/business-website-design/business-case-1.webp",
     imageAlt: "Small business website design project",
   },
   {
     title: "E-commerce business",
     desc: "Rebuilt on a lean architecture. Pages are 62% faster.",
-    image: "/images/services/business-website-design-services/business-case-2.webp",
+    image: "/images/services/business-website-design/business-case-2.webp",
     imageAlt: "Corporate website design project",
   },
   {
     title: "SaaS business",
     desc: "Rebuilt in Next.js. Load time now under 1.5 seconds.",
-    image: "/images/services/business-website-design-services/business-case-3.webp",
+    image: "/images/services/business-website-design/business-case-3.webp",
     imageAlt: "Service business website design project",
   },
 ];
@@ -704,7 +704,7 @@ export default function BusinessWebsiteDesignServicePage() {
               <figure className="relative rounded-3xl overflow-hidden border border-white/15 bg-slate-900/60 shadow-2xl shadow-black/40 p-2">
                 <div className="rounded-2xl overflow-hidden bg-slate-950">
                   <Image
-                    src="/images/services/business-website-design-services/hero-business-website-design.webp"
+                    src="/images/services/business-website-design/hero-business-website-design.webp"
                     width={840}
                     height={640}
                     alt="Business website design company team designing a website"
@@ -1014,7 +1014,7 @@ export default function BusinessWebsiteDesignServicePage() {
               <figure className="rounded-3xl overflow-hidden border border-slate-200/80 bg-white p-2 shadow-xl shadow-slate-200/50">
                 <div className="rounded-2xl overflow-hidden">
                   <Image
-                    src="/images/services/business-website-design-services/business-website-overview.webp"
+                    src="/images/services/business-website-design/business-website-overview.webp"
                     width={600}
                     height={480}
                     alt="Business website design company reviewing a new website design"

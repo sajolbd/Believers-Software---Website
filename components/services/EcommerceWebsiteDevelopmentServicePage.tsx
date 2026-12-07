@@ -217,7 +217,7 @@ const detailedServiceSections = [
       "Brands with special workflows",
     ],
     image:
-      "/images/services/ecommerce-website-development-company/ecommerce-custom.webp",
+      "/images/services/e-commerce-website-development/ecommerce-custom.webp",
     imageAlt: "Custom ecommerce website development",
   },
   {
@@ -235,7 +235,7 @@ const detailedServiceSections = [
     ],
     bestFor: ["Small and mid-size stores", "Content-led brands", "Fast launches"],
     image:
-      "/images/services/ecommerce-website-development-company/ecommerce-woocommerce.webp",
+      "/images/services/e-commerce-website-development/ecommerce-woocommerce.webp",
     imageAlt: "WooCommerce store development",
   },
   {
@@ -257,7 +257,7 @@ const detailedServiceSections = [
       "Performance-critical shops",
     ],
     image:
-      "/images/services/ecommerce-website-development-company/ecommerce-headless.webp",
+      "/images/services/e-commerce-website-development/ecommerce-headless.webp",
     imageAlt: "Headless Next.js ecommerce storefront development",
   },
   {
@@ -274,7 +274,7 @@ const detailedServiceSections = [
       "Invoice, credit and ERP connections",
     ],
     bestFor: ["Wholesalers", "Distributors", "Manufacturers"],
-    image: "/images/services/ecommerce-website-development-company/ecommerce-b2b.webp",
+    image: "/images/services/e-commerce-website-development/ecommerce-b2b.webp",
     imageAlt: "B2B and wholesale ecommerce development",
   },
   {
@@ -296,7 +296,7 @@ const detailedServiceSections = [
       "Community platforms",
     ],
     image:
-      "/images/services/ecommerce-website-development-company/ecommerce-marketplace.webp",
+      "/images/services/e-commerce-website-development/ecommerce-marketplace.webp",
     imageAlt: "Marketplace and multi-vendor ecommerce development",
   },
   {
@@ -318,7 +318,7 @@ const detailedServiceSections = [
       "Teams tired of manual work",
     ],
     image:
-      "/images/services/ecommerce-website-development-company/ecommerce-integrations.webp",
+      "/images/services/e-commerce-website-development/ecommerce-integrations.webp",
     imageAlt: "Ecommerce payment and shipping integrations",
   },
   {
@@ -340,7 +340,7 @@ const detailedServiceSections = [
       "Rebranding businesses",
     ],
     image:
-      "/images/services/ecommerce-website-development-company/ecommerce-migration.webp",
+      "/images/services/e-commerce-website-development/ecommerce-migration.webp",
     imageAlt: "Ecommerce migration and redesign",
   },
   {
@@ -358,7 +358,7 @@ const detailedServiceSections = [
     ],
     bestFor: ["Live stores", "Growing brands", "Busy owners"],
     image:
-      "/images/services/ecommerce-website-development-company/ecommerce-support.webp",
+      "/images/services/e-commerce-website-development/ecommerce-support.webp",
     imageAlt: "Ecommerce store maintenance and growth",
   },
 ];
@@ -480,21 +480,21 @@ const caseStudies = [
     title: "Plugin-heavy store",
     desc: "Rebuilt on a lean architecture. Pages are 62% faster, helping both checkout and rankings.",
     image:
-      "/images/services/ecommerce-website-development-company/ecommerce-case-1.webp",
+      "/images/services/e-commerce-website-development/ecommerce-case-1.webp",
     imageAlt: "Ecommerce website development project",
   },
   {
     title: "Next.js storefront",
     desc: "Rebuilt for speed. Load time now under 1.5 seconds.",
     image:
-      "/images/services/ecommerce-website-development-company/ecommerce-case-2.webp",
+      "/images/services/e-commerce-website-development/ecommerce-case-2.webp",
     imageAlt: "WooCommerce store development project",
   },
   {
     title: "Maintained stores",
     desc: "99.9% uptime across sites on our maintenance plans.",
     image:
-      "/images/services/ecommerce-website-development-company/ecommerce-case-3.webp",
+      "/images/services/e-commerce-website-development/ecommerce-case-3.webp",
     imageAlt: "Headless ecommerce storefront project",
   },
 ];
@@ -726,7 +726,7 @@ export default function EcommerceWebsiteDevelopmentServicePage() {
               <figure className="relative rounded-3xl overflow-hidden border border-white/15 bg-slate-900/60 shadow-2xl shadow-black/40 p-2">
                 <div className="rounded-2xl overflow-hidden bg-slate-950">
                   <Image
-                    src="/images/services/ecommerce-website-development-company/hero-ecommerce-website-development.webp"
+                    src="/images/services/e-commerce-website-development/hero-ecommerce-website-development.webp"
                     width={840}
                     height={640}
                     alt="Ecommerce website development company building an online store"
@@ -1058,7 +1058,7 @@ export default function EcommerceWebsiteDevelopmentServicePage() {
               <figure className="rounded-3xl overflow-hidden border border-slate-200/80 bg-white p-2 shadow-xl shadow-slate-200/50">
                 <div className="rounded-2xl overflow-hidden">
                   <Image
-                    src="/images/services/ecommerce-website-development-company/ecommerce-development-overview.webp"
+                    src="/images/services/e-commerce-website-development/ecommerce-development-overview.webp"
                     width={600}
                     height={480}
                     alt="Ecommerce website development company building an online store"
